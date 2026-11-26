@@ -1,0 +1,1818 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Latihan Soal ASAS - Pendidikan Pancasila Kelas VIII Bab 3</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            royal: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              200: '#bfdbfe',
+              300: '#93c5fd',
+              400: '#60a5fa',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              800: '#1e40af',
+              900: '#1e3a8a',
+              950: '#172554',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html, body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f8fafc;
+      color: #1e293b;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+    /* Custom scrollbar biru elegan agar ramah iframe */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #dbeafe;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #2563eb;
+      border-radius: 9999px;
+    }
+    .option-card {
+      transition: all 0.18s ease-in-out;
+    }
+    .option-card:hover:not(.disabled-opt) {
+      transform: translateY(-1px);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between selection:bg-blue-200 selection:text-blue-950">
+
+  <!-- HEADER UTAMA (URUTAN 3 BARIS PERSIS SESUAI PEDOMAN) -->
+  <header class="bg-gradient-to-r from-blue-900 via-blue-700 to-sky-700 text-white shadow-md border-b-4 border-blue-950">
+    <div class="max-w-6xl mx-auto px-4 py-5 sm:py-6 text-center">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-950/40 border border-sky-300/40 text-sky-100 text-xs font-semibold tracking-wider uppercase mb-2">
+        <span>Asesmen Sumatif Akhir Semester</span>
+        <span>•</span>
+        <span>Literasi &amp; Numerasi HOTS</span>
+      </div>
+      <h1 class="text-xl sm:text-2xl md:text-3xl font-extrabold tracking-tight uppercase drop-shadow-sm">
+        LATIHAN SOAL ASAS
+      </h1>
+      <h2 class="text-base sm:text-lg md:text-xl font-bold text-sky-100 mt-0.5 uppercase tracking-wide">
+        PENDIDIKAN PANCASILA KELAS VIII
+      </h2>
+      <p class="text-xs sm:text-sm md:text-base font-medium text-blue-100 mt-1 max-w-3xl mx-auto">
+        BAB 3 : PERATURAN DI NEGARAKU
+      </p>
+    </div>
+  </header>
+
+  <!-- KONTEN UTAMA -->
+  <main class="flex-grow max-w-6xl w-full mx-auto px-3 sm:px-5 py-5">
+
+    <!-- LAYAR AWAL: PILIH MODE -->
+    <section id="start-screen" class="bg-white rounded-2xl shadow-sm border border-blue-200 p-5 sm:p-8 max-w-4xl mx-auto">
+      <div class="text-center mb-6">
+        <span class="inline-block px-3 py-1 rounded-lg bg-blue-100 text-blue-800 font-bold text-xs uppercase tracking-wider mb-2">
+          Petunjuk &amp; Pemilihan Mode
+        </span>
+        <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900">
+          Selamat Datang di Ruang Latihan Interaktif
+        </h3>
+        <p class="text-sm sm:text-base text-slate-600 mt-2 max-w-2xl mx-auto">
+          Paket evaluasi ini memuat <strong>25 soal HOTS (C3–C6)</strong> dengan tingkat kesulitan Sedang hingga Sangat Sulit, terdiri atas <strong>18 Pilihan Ganda</strong> dan <strong>7 Pilihan Ganda Kompleks</strong> berbasis wacana kisah, data Kemenkumham, bagan pembentukan undang-undang, piramida hierarki, dan ilustrasi. Urutan soal serta opsi jawaban otomatis diacak di setiap sesi!
+        </p>
+      </div>
+
+      <!-- Ringkasan Komposisi -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-7">
+        <div class="bg-blue-50/90 border border-blue-200 rounded-xl p-3 text-center">
+          <div class="text-xs text-blue-700 font-semibold uppercase">Total Butir</div>
+          <div class="text-xl font-extrabold text-blue-950 mt-0.5">25 Soal</div>
+        </div>
+        <div class="bg-blue-50/90 border border-blue-200 rounded-xl p-3 text-center">
+          <div class="text-xs text-blue-700 font-semibold uppercase">Bentuk Soal</div>
+          <div class="text-sm sm:text-base font-extrabold text-blue-950 mt-1">18 PG &amp; 7 PGK</div>
+        </div>
+        <div class="bg-blue-50/90 border border-blue-200 rounded-xl p-3 text-center">
+          <div class="text-xs text-blue-700 font-semibold uppercase">Level Kognitif</div>
+          <div class="text-xl font-extrabold text-blue-950 mt-0.5">C3 – C6</div>
+        </div>
+        <div class="bg-blue-50/90 border border-blue-200 rounded-xl p-3 text-center">
+          <div class="text-xs text-blue-700 font-semibold uppercase">Waktu Latihan</div>
+          <div class="text-xl font-extrabold text-blue-950 mt-0.5">60 Menit</div>
+        </div>
+      </div>
+
+      <!-- Pilihan Mode -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+        <!-- Mode Belajar -->
+        <div class="rounded-2xl border-2 border-sky-300 bg-gradient-to-b from-sky-50/80 to-white p-5 flex flex-col justify-between hover:border-blue-600 transition shadow-sm">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="px-3 py-1 rounded-full bg-sky-600 text-white text-xs font-bold uppercase tracking-wide">
+                Direkomendasikan untuk Pemahaman
+              </span>
+              <svg class="w-7 h-7 text-sky-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+              </svg>
+            </div>
+            <h4 class="text-lg sm:text-xl font-extrabold text-slate-900">Mode Belajar</h4>
+            <ul class="text-sm text-slate-700 space-y-2 mt-3">
+              <li class="flex items-start gap-2">
+                <span class="text-sky-600 font-bold">✓</span>
+                <span>Tanpa batas waktu (timer nonaktif) agar kamu fokus menganalisis setiap stimulus dan bagan.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-sky-600 font-bold">✓</span>
+                <span>Tersedia tombol <strong>"Periksa Jawaban"</strong> pada setiap nomor soal.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-sky-600 font-bold">✓</span>
+                <span>Langsung menampilkan status <strong>Benar / Salah</strong> beserta kunci dan pembahasan lengkap.</span>
+              </li>
+            </ul>
+          </div>
+          <button onclick="startQuiz('belajar')" class="mt-6 w-full py-3 px-4 rounded-xl bg-sky-600 hover:bg-sky-700 active:bg-sky-800 text-white font-bold text-sm sm:text-base shadow-sm transition cursor-pointer">
+            Mulai Mode Belajar →
+          </button>
+        </div>
+
+        <!-- Mode Latihan -->
+        <div class="rounded-2xl border-2 border-blue-400 bg-gradient-to-b from-blue-50/80 to-white p-5 flex flex-col justify-between hover:border-blue-800 transition shadow-sm">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="px-3 py-1 rounded-full bg-blue-900 text-blue-50 text-xs font-bold uppercase tracking-wide">
+                Simulasi Ujian ASAS
+              </span>
+              <svg class="w-7 h-7 text-blue-900" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <h4 class="text-lg sm:text-xl font-extrabold text-slate-900">Mode Latihan (Ujian)</h4>
+            <ul class="text-sm text-slate-700 space-y-2 mt-3">
+              <li class="flex items-start gap-2">
+                <span class="text-blue-700 font-bold">✓</span>
+                <span>Dilengkapi penghitung waktu mundur <strong>60 menit</strong> layaknya ujian sekolah sesungguhnya.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-blue-700 font-bold">✓</span>
+                <span>Kunci jawaban &amp; pembahasan disembunyikan selama pengerjaan berlangsung.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-blue-700 font-bold">✓</span>
+                <span>Tersedia fitur <strong>Tandai Ragu-Ragu</strong>, rekap skor akhir, dan tinjauan pembahasan.</span>
+              </li>
+            </ul>
+          </div>
+          <button onclick="startQuiz('latihan')" class="mt-6 w-full py-3 px-4 rounded-xl bg-blue-800 hover:bg-blue-900 active:bg-blue-950 text-white font-bold text-sm sm:text-base shadow-sm transition cursor-pointer">
+            Mulai Mode Latihan →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- LAYAR KUIS AKTIF -->
+    <section id="quiz-screen" class="hidden">
+      <!-- Top Control Bar -->
+      <div class="bg-white rounded-2xl border border-blue-200 shadow-sm p-3 sm:p-4 mb-4 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-2 sm:gap-3">
+          <span id="mode-badge" class="px-3 py-1 rounded-lg text-xs font-extrabold uppercase tracking-wider bg-blue-100 text-blue-900 border border-blue-300">
+            MODE BELAJAR
+          </span>
+          <span id="progress-text" class="text-xs sm:text-sm font-semibold text-slate-600">
+            Terjawab: 0 / 25
+          </span>
+        </div>
+
+        <div class="flex items-center gap-2 sm:gap-3">
+          <!-- Timer (Hanya muncul di Mode Latihan) -->
+          <div id="timer-box" class="hidden items-center gap-1.5 px-3 py-1.5 rounded-xl bg-blue-50 border border-blue-300 text-blue-900 font-mono font-bold text-sm">
+            <svg class="w-4 h-4 text-blue-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <span id="timer-display">60:00</span>
+          </div>
+
+          <button onclick="openSwitchModal()" class="px-3 py-1.5 rounded-xl border border-blue-300 bg-blue-50 hover:bg-blue-100 text-blue-900 text-xs sm:text-sm font-semibold transition cursor-pointer">
+            Ganti Mode / Reset
+          </button>
+
+          <button id="finish-btn" onclick="openFinishModal()" class="px-3.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold shadow-sm transition cursor-pointer">
+            Selesai &amp; Nilai
+          </button>
+        </div>
+      </div>
+
+      <!-- Grid Utama: Kartu Soal (Kiri/Atas) + Navigasi Nomor (Kanan/Bawah) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+        
+        <!-- Area Soal (8 Kolom) -->
+        <div class="lg:col-span-8 bg-white rounded-2xl border border-blue-200 shadow-sm p-4 sm:p-6">
+          <!-- Header Soal: Nomor, Tipe, Level Kognitif, Kesulitan -->
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-4 border-b border-blue-100">
+            <div class="flex items-center gap-2">
+              <span id="q-number-badge" class="px-3 py-1 rounded-xl bg-blue-700 text-white font-extrabold text-sm">
+                Soal 1 dari 25
+              </span>
+              <span id="q-type-badge" class="px-2.5 py-1 rounded-lg bg-blue-100 text-blue-900 font-bold text-xs">
+                Pilihan Ganda
+              </span>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <span id="q-cog-badge" class="px-2.5 py-1 rounded-lg bg-sky-50 text-sky-800 border border-sky-200 font-bold text-xs">
+                C4 (Analisis)
+              </span>
+              <span id="q-diff-badge" class="px-2.5 py-1 rounded-lg bg-indigo-50 text-indigo-800 border border-indigo-200 font-bold text-xs">
+                Sulit
+              </span>
+            </div>
+          </div>
+
+          <!-- Instruksi Khusus PG Kompleks -->
+          <div id="pgk-instruction" class="hidden mb-4 p-3 rounded-xl bg-sky-50 border-l-4 border-sky-600 text-sky-950 text-xs sm:text-sm font-semibold flex items-center gap-2">
+            <svg class="w-5 h-5 text-sky-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <span id="pgk-instruction-text">PILIHAN GANDA KOMPLEKS — Pilihlah lebih dari satu pernyataan yang benar!</span>
+          </div>
+
+          <!-- Kontainer Stimulus -->
+          <div id="stimulus-container" class="mb-5"></div>
+
+          <!-- Pertanyaan -->
+          <div id="question-text" class="text-slate-900 font-semibold text-sm sm:text-base leading-relaxed mb-4"></div>
+
+          <!-- Opsi Jawaban -->
+          <div id="options-container" class="space-y-2.5"></div>
+
+          <!-- Tombol Aksi Soal (Mode Belajar: Periksa Jawaban | Mode Latihan: Tandai Ragu-Ragu) -->
+          <div class="mt-5 pt-4 border-t border-blue-100 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-2">
+              <button id="check-answer-btn" onclick="checkCurrentAnswer()" class="hidden px-4 py-2.5 rounded-xl bg-blue-700 hover:bg-blue-800 text-white font-bold text-xs sm:text-sm shadow-sm transition cursor-pointer">
+                Periksa Jawaban
+              </button>
+              <label id="doubt-checkbox-wrap" class="hidden inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-amber-50 border border-amber-300 text-amber-900 text-xs sm:text-sm font-semibold cursor-pointer select-none">
+                <input type="checkbox" id="doubt-checkbox" onchange="toggleDoubt()" class="w-4 h-4 accent-amber-600 rounded cursor-pointer" />
+                <span>Tandai Ragu-Ragu</span>
+              </label>
+            </div>
+
+            <div class="flex items-center gap-2 ml-auto">
+              <button id="prev-btn" onclick="prevQuestion()" class="px-3.5 py-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 disabled:opacity-40 text-slate-700 font-semibold text-xs sm:text-sm transition cursor-pointer">
+                ← Sebelumnya
+              </button>
+              <button id="next-btn" onclick="nextQuestion()" class="px-4 py-2 rounded-xl bg-blue-700 hover:bg-blue-800 disabled:opacity-40 text-white font-bold text-xs sm:text-sm shadow-sm transition cursor-pointer">
+                Berikutnya →
+              </button>
+            </div>
+          </div>
+
+          <!-- Kotak Pembahasan (Muncul saat dicek di Mode Belajar atau saat Review Mode Latihan) -->
+          <div id="explanation-box" class="hidden mt-5 rounded-2xl p-4 sm:p-5 border-2">
+            <div class="flex items-center gap-2 mb-2">
+              <span id="exp-status-icon" class="text-lg"></span>
+              <h4 id="exp-status-title" class="font-extrabold text-sm sm:text-base"></h4>
+            </div>
+            <p id="exp-key-text" class="text-xs sm:text-sm font-bold mb-2"></p>
+            <div id="exp-detail-text" class="text-xs sm:text-sm leading-relaxed text-slate-800 space-y-1.5"></div>
+          </div>
+        </div>
+
+        <!-- Panel Navigasi Nomor Soal (4 Kolom) -->
+        <aside class="lg:col-span-4 bg-white rounded-2xl border border-blue-200 shadow-sm p-4 sm:p-5 lg:sticky lg:top-4">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="font-extrabold text-slate-900 text-sm sm:text-base">Navigasi Nomor Soal</h3>
+            <span class="text-xs font-semibold text-blue-700">1 – 25</span>
+          </div>
+
+          <div id="nav-grid" class="grid grid-cols-5 gap-2 mb-4"></div>
+
+          <!-- Legenda Warna -->
+          <div class="border-t border-blue-100 pt-3 space-y-1.5 text-xs text-slate-600">
+            <div class="flex items-center gap-2">
+              <span class="w-3.5 h-3.5 rounded bg-blue-700 inline-block"></span>
+              <span>Sedang dibuka</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-3.5 h-3.5 rounded bg-blue-100 border border-blue-400 inline-block"></span>
+              <span>Sudah dijawab</span>
+            </div>
+            <div id="legend-doubt" class="flex items-center gap-2">
+              <span class="w-3.5 h-3.5 rounded bg-amber-300 border border-amber-600 inline-block"></span>
+              <span>Ditandai ragu-ragu</span>
+            </div>
+            <div id="legend-eval" class="hidden space-y-1.5">
+              <div class="flex items-center gap-2">
+                <span class="w-3.5 h-3.5 rounded bg-emerald-500 inline-block"></span>
+                <span>Jawaban Benar</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="w-3.5 h-3.5 rounded bg-rose-500 inline-block"></span>
+                <span>Jawaban Salah</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-3.5 h-3.5 rounded bg-slate-100 border border-slate-300 inline-block"></span>
+              <span>Belum dijawab</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- LAYAR HASIL AKHIR (MODE LATIHAN / REKAP) -->
+    <section id="result-screen" class="hidden bg-white rounded-2xl border border-blue-200 shadow-sm p-5 sm:p-8 max-w-4xl mx-auto">
+      <div class="text-center border-b border-blue-100 pb-6">
+        <span class="inline-block px-3 py-1 rounded-full bg-blue-100 text-blue-900 font-bold text-xs uppercase tracking-wider mb-2">
+          Hasil Evaluasi ASAS Bab 3
+        </span>
+        <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Rekapitulasi Capaian Belajar</h3>
+        <p id="result-subtitle" class="text-sm text-slate-600 mt-1">
+          Berikut adalah hasil analisis pengerjaan soal literasi dan numerasi Pendidikan Pancasila Kelas VIII Bab 3.
+        </p>
+
+        <!-- Kartu Skor Utama -->
+        <div class="mt-6 inline-flex flex-col items-center justify-center w-40 h-40 rounded-full bg-gradient-to-br from-blue-600 via-blue-700 to-indigo-900 text-white shadow-lg border-4 border-blue-100">
+          <span class="text-xs font-bold uppercase tracking-wider text-sky-200">Skor Akhir</span>
+          <span id="final-score" class="text-4xl sm:text-5xl font-extrabold mt-0.5">0</span>
+          <span id="final-predicate" class="text-xs font-semibold mt-1 px-2.5 py-0.5 rounded-full bg-blue-950/50">Predikat</span>
+        </div>
+      </div>
+
+      <!-- Rincian Statistik -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 my-6">
+        <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-3.5 text-center">
+          <div class="text-xs font-bold text-emerald-700 uppercase">Jawaban Benar</div>
+          <div id="stat-correct" class="text-2xl font-extrabold text-emerald-900 mt-1">0</div>
+        </div>
+        <div class="bg-rose-50 border border-rose-200 rounded-xl p-3.5 text-center">
+          <div class="text-xs font-bold text-rose-700 uppercase">Jawaban Salah</div>
+          <div id="stat-wrong" class="text-2xl font-extrabold text-rose-900 mt-1">0</div>
+        </div>
+        <div class="bg-blue-50 border border-blue-200 rounded-xl p-3.5 text-center">
+          <div class="text-xs font-bold text-blue-700 uppercase">PG Biasa (18)</div>
+          <div id="stat-pg" class="text-2xl font-extrabold text-blue-950 mt-1">0/18</div>
+        </div>
+        <div class="bg-sky-50 border border-sky-200 rounded-xl p-3.5 text-center">
+          <div class="text-xs font-bold text-sky-700 uppercase">PG Kompleks (7)</div>
+          <div id="stat-pgk" class="text-2xl font-extrabold text-sky-950 mt-1">0/7</div>
+        </div>
+      </div>
+
+      <!-- Analisis Capaian Submateri & HOTS -->
+      <div class="bg-blue-50/60 border border-blue-200 rounded-2xl p-4 sm:p-5 mb-6">
+        <h4 class="font-extrabold text-slate-900 text-sm sm:text-base mb-3">Analisis Penguasaan Subbab Materi</h4>
+        <div id="topic-analysis" class="space-y-3 text-xs sm:text-sm"></div>
+      </div>
+
+      <!-- Tombol Aksi Hasil -->
+      <div class="flex flex-wrap items-center justify-center gap-3">
+        <button onclick="enterReviewMode()" class="px-5 py-3 rounded-xl bg-blue-700 hover:bg-blue-800 text-white font-bold text-sm sm:text-base shadow-sm transition cursor-pointer">
+          Lihat Pembahasan Lengkap (1–25)
+        </button>
+        <button onclick="resetToHome()" class="px-5 py-3 rounded-xl border-2 border-blue-400 bg-white hover:bg-blue-50 text-blue-900 font-bold text-sm sm:text-base transition cursor-pointer">
+          Ulangi / Pilih Mode Lain
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- MODAL KONFIRMASI KUSTOM (PENGGANTI ALERT/CONFIRM) -->
+  <div id="custom-modal" class="hidden fixed inset-0 z-50 bg-slate-950/50 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl border border-blue-200 max-w-md w-full p-5 sm:p-6 shadow-xl">
+      <h4 id="modal-title" class="text-lg font-extrabold text-slate-900">Konfirmasi</h4>
+      <p id="modal-message" class="text-sm text-slate-600 mt-2 leading-relaxed"></p>
+      <div class="mt-5 flex items-center justify-end gap-2.5">
+        <button onclick="closeModal()" class="px-4 py-2 rounded-xl border border-slate-300 text-slate-700 font-semibold text-sm hover:bg-slate-50 cursor-pointer">
+          Batal
+        </button>
+        <button id="modal-confirm-btn" class="px-4 py-2 rounded-xl bg-blue-700 hover:bg-blue-800 text-white font-bold text-sm cursor-pointer">
+          Ya, Lanjutkan
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER WAJIB SESUAI PEDOMAN -->
+  <footer class="bg-blue-950 text-blue-100 border-t-4 border-sky-500 mt-8">
+    <div class="max-w-6xl mx-auto px-4 py-5 text-center text-xs sm:text-sm space-y-1">
+      <p class="font-medium text-sky-200">
+        Sumber: Buku Siswa Pendidikan Pancasila SMP/MTs Kelas VIII (Kemendikbudristek, 2023)
+      </p>
+      <p class="font-bold text-sky-400 tracking-wide">
+        <a href="https://www.pakwaronline.com" target="_blank" rel="noopener noreferrer" class="hover:underline">www.pakwaronline.com</a>
+      </p>
+      <p class="text-blue-300/80 italic font-medium">
+        Shared &amp; Educated
+      </p>
+    </div>
+  </footer>
+
+  <!-- DATA & LOGIKA APLIKASI -->
+  <script>
+    /**
+     * BANK SOAL ASAS PENDIDIKAN PANCASILA KELAS VIII - BAB 3
+     * "Peraturan di Negaraku"
+     * Sebaran:
+     * - Subbab A (5 soal: 4 PG + 1 PGK) -> Peraturan di Rumahku, Sekolahku, Lingkunganku, dan Negaraku
+     * - Subbab B (5 soal: 3 PG + 2 PGK) -> Pengertian & Asas Tata Urutan Peraturan Perundang-undangan
+     * - Subbab C (7 soal: 5 PG + 2 PGK) -> Jenis dan Tata Urutan Peraturan Perundang-undangan
+     * - Subbab D (4 soal: 3 PG + 1 PGK) -> Implementasi Peraturan Perundang-undangan
+     * - Subbab E (4 soal: 3 PG + 1 PGK) -> Komitmen Penerapan Tata Urutan Peraturan Perundang-undangan
+     */
+    const baseQuestionsData = [
+      // ==================== SUBBAB A: PERATURAN DI RUMAHKU, SEKOLAHKU, LINGKUNGANKU, DAN NEGARAKU (5 SOAL: 4 PG + 1 PGK) ====================
+
+      // SOAL 1 (C4 - Sedang - PG)
+      {
+        id: 1,
+        subbab: "A. Peraturan di Rumahku, Sekolahku, Lingkunganku, dan Negaraku",
+        type: "pg",
+        cognitive: "C4 (Analisis)",
+        difficulty: "Sedang",
+        stimulus: `
+          <div class="bg-blue-50/70 border border-blue-200 rounded-xl p-4">
+            <p class="text-xs sm:text-sm font-bold text-blue-950 mb-2">Simak kutipan kisah inspiratif mengenai pengelolaan bank sampah karang taruna berikut!</p>
+            <div class="flex flex-col sm:flex-row items-center gap-4">
+              <div class="shrink-0 text-center">
+                <svg class="w-36 h-28 rounded-xl border border-blue-300 shadow-xs" viewBox="0 0 180 140" fill="none">
+                  <rect width="180" height="140" fill="#eff6ff"/>
+                  <!-- Posko Bank Sampah -->
+                  <polygon points="24,52 90,22 156,52" fill="#1d4ed8"/>
+                  <rect x="30" y="52" width="120" height="58" rx="4" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+                  <text x="90" y="68" font-size="7.5" font-weight="bold" fill="#1e3a8a" text-anchor="middle">BANK SAMPAH RT</text>
+                  <!-- Pembagian Hasil 70% : 30% -->
+                  <rect x="44" y="76" width="56" height="14" rx="3" fill="#0284c7"/>
+                  <text x="72" y="85.5" font-size="6.5" font-weight="bold" fill="#ffffff" text-anchor="middle">70% Warga</text>
+                  <rect x="104" y="76" width="32" height="14" rx="3" fill="#10b981"/>
+                  <text x="120" y="85.5" font-size="6.2" font-weight="bold" fill="#ffffff" text-anchor="middle">30%</text>
+                  <text x="90" y="128" font-size="7" font-weight="bold" fill="#1e40af" text-anchor="middle">TERTIB KARENA ATURAN BERSAMA</text>
+                </svg>
+                <span class="block text-[10px] text-slate-500 mt-1">Ilustrasi Bank Sampah Cipete (Adaptasi Kompas, 2018)</span>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                Nahda Arzita bersama anggota karang taruna memelopori gerakan bank sampah botol plastik di lingkungannya. Awalnya kegiatan sempat terhambat karena warga belum tertib memilah sampah. Setelah Ketua RT menerbitkan aturan pemilahan sampah bulanan dengan pembagian hasil penjualan 70% untuk warga dan 30% untuk kas karang taruna, lingkungan menjadi bersih dan tertib.
+              </p>
+            </div>
+          </div>
+        `,
+        question: "Berdasarkan kisah pengelolaan bank sampah tersebut, fungsi utama keberadaan peraturan di lingkungan masyarakat adalah ....",
+        options: [
+          "mengubah kebiasaan warga dari tidak tertib menjadi terkelola sehingga tercipta kenyamanan bersama",
+          "memberikan kekuasaan mutlak kepada pengurus karang taruna untuk menghukum warga yang lalai",
+          "menggantikan peran petugas kebersihan pemerintah daerah dalam mengangkut sampah rumah tangga",
+          "mewajibkan seluruh warga membeli botol plastik bekas demi menambah pemasukan kas rukun tetangga"
+        ],
+        answer: [0],
+        explanation: "Peraturan RT membuat kegiatan pemilahan sampah berjalan tertib, adil, dan memberi manfaat ekonomis serta kebersihan bagi seluruh warga."
+      },
+
+      // SOAL 2 (C3 - Sedang - PG)
+      {
+        id: 2,
+        subbab: "A. Peraturan di Rumahku, Sekolahku, Lingkunganku, dan Negaraku",
+        type: "pg",
+        cognitive: "C3 (Aplikasi)",
+        difficulty: "Sedang",
+        stimulus: `
+          <div class="bg-sky-50/70 border border-sky-200 rounded-xl p-4">
+            <p class="text-xs sm:text-sm font-bold text-sky-950 mb-2">Perhatikan ilustrasi spanduk program masyarakat di Kota Bekasi berikut!</p>
+            <div class="flex flex-col sm:flex-row items-center gap-4">
+              <div class="shrink-0 text-center">
+                <svg class="w-36 h-28 rounded-xl border border-sky-300 shadow-xs" viewBox="0 0 180 140" fill="none">
+                  <rect width="180" height="140" fill="#e0f2fe"/>
+                  <rect x="18" y="18" width="144" height="86" rx="8" fill="#1e3a8a" stroke="#38bdf8" stroke-width="2"/>
+                  <text x="90" y="38" font-size="7.5" font-weight="bold" fill="#fde047" text-anchor="middle">JAM BELAJAR MASYARAKAT</text>
+                  <text x="90" y="54" font-size="8.5" font-weight="bold" fill="#ffffff" text-anchor="middle">PUKUL 18.30 – 21.00 WIB</text>
+                  <text x="90" y="70" font-size="6.8" fill="#bae6fd" text-anchor="middle">MATIKAN TV &amp; GAWAI</text>
+                  <text x="90" y="84" font-size="6.8" fill="#bae6fd" text-anchor="middle">DAMPINGI PUTRA-PUTRI BELAJAR</text>
+                  <text x="90" y="124" font-size="7" font-weight="bold" fill="#0369a1" text-anchor="middle">KESEPATAKAN LINGKUNGAN RT/RW</text>
+                </svg>
+                <span class="block text-[10px] text-slate-500 mt-1">Ilustrasi Jam Belajar Warga (Adaptasi Republika, 2021)</span>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                Pengurus RT 05 di salah satu perumahan Kota Bekasi menyepakati aturan <em>Jam Belajar Masyarakat</em> setiap pukul 18.30 hingga 21.00 WIB. Selama jam tersebut, warga diminta mematikan televisi dengan suara keras, membatasi penggunaan gawai anak, serta mendampingi putra-putri mereka belajar di rumah.
+              </p>
+            </div>
+          </div>
+        `,
+        question: "Pemberlakuan aturan 'Jam Belajar Masyarakat' pada ilustrasi tersebut membuktikan bahwa ....",
+        options: [
+          "pembentukan karakter disiplin pelajar merupakan tanggung jawab bersama antara keluarga, sekolah, dan masyarakat",
+          "pengurus rukun tetangga berwenang mengambil alih tugas guru dalam memberikan penilaian akademik siswa",
+          "aturan di lingkungan masyarakat hanya dapat berjalan efektif apabila disertai ancaman denda uang tunai",
+          "penggunaan televisi dan telepon seluler dilarang sepenuhnya bagi seluruh warga perumahan sepanjang hari"
+        ],
+        answer: [0],
+        explanation: "Aturan jam belajar masyarakat menunjukkan bahwa mendidik anak dan menciptakan suasana kondusif bukan hanya tugas orang tua dan guru, tetapi juga didukung oleh kesepakatan lingkungan masyarakat."
+      },
+
+      // SOAL 3 (C4 - Sulit - PGK)
+      {
+        id: 3,
+        subbab: "A. Peraturan di Rumahku, Sekolahku, Lingkunganku, dan Negaraku",
+        type: "pgk",
+        cognitive: "C4 (Analisis)",
+        difficulty: "Sulit",
+        instructionText: "PILIHAN GANDA KOMPLEKS — Pilihlah tiga pernyataan yang paling sesuai!",
+        stimulus: `
+          <div class="bg-white border border-blue-200 rounded-xl p-4 overflow-x-auto">
+            <p class="text-xs sm:text-sm font-bold text-blue-950 mb-2">Perhatikan tabel perbandingan karakteristik aturan di berbagai lingkup kehidupan berikut!</p>
+            <table class="w-full text-xs sm:text-sm text-left border-collapse">
+              <thead>
+                <tr class="bg-blue-100 text-blue-950">
+                  <th class="p-2 border border-blue-200">Lingkup Aturan</th>
+                  <th class="p-2 border border-blue-200">Bentuk &amp; Sifat Aturan</th>
+                  <th class="p-2 border border-blue-200">Tujuan Utama</th>
+                </tr>
+              </thead>
+              <tbody class="text-slate-700">
+                <tr>
+                  <td class="p-2 border border-blue-200 font-semibold">Keluarga</td>
+                  <td class="p-2 border border-blue-200">Ada yang tertulis (jadwal piket rumah) maupun tidak tertulis</td>
+                  <td class="p-2 border border-blue-200">Mewujudkan keharmonisan, tanggung jawab, dan adab anggota keluarga</td>
+                </tr>
+                <tr class="bg-blue-50/40">
+                  <td class="p-2 border border-blue-200 font-semibold">Sekolah</td>
+                  <td class="p-2 border border-blue-200">Tata tertib tertulis yang berlaku bagi seluruh warga sekolah</td>
+                  <td class="p-2 border border-blue-200">Menyatukan keberagaman latar belakang siswa dalam ketertiban belajar</td>
+                </tr>
+                <tr>
+                  <td class="p-2 border border-blue-200 font-semibold">Kecamatan</td>
+                  <td class="p-2 border border-blue-200">Kebijakan layanan publik (misal: buka layanan KTP/KK hari Sabtu)</td>
+                  <td class="p-2 border border-blue-200">Mempermudah akses pelayanan administrasi bagi warga masyarakat</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        `,
+        question: "Berdasarkan tabel di atas, pilihlah tiga simpulan analisis yang paling tepat!",
+        options: [
+          "Setiap lingkungan kehidupan memiliki aturan yang disesuaikan dengan kebutuhan dan karakteristik warganya",
+          "Peraturan yang baik tidak hanya membatasi perilaku, tetapi juga mempermudah pelayanan bagi masyarakat",
+          "Tata tertib sekolah berfungsi mengikat seluruh warga sekolah yang berasal dari beragam suku dan budaya",
+          "Aturan di dalam rumah tangga tidak memiliki daya ikat apabila tidak dicetak dan ditempel di dinding ruang tamu"
+        ],
+        answer: [0, 1, 2],
+        explanation: "Pernyataan 1, 2, dan 3 benar sesuai tabel. Pernyataan 4 keliru karena aturan tidak tertulis di rumah yang lahir dari kesepakatan keluarga tetap mengikat dan wajib dipatuhi seluruh anggota keluarga."
+      },
+
+      // SOAL 4 (C4 - Sedang - PG)
+      {
+        id: 4,
+        subbab: "A. Peraturan di Rumahku, Sekolahku, Lingkunganku, dan Negaraku",
+        type: "pg",
+        cognitive: "C4 (Analisis)",
+        difficulty: "Sedang",
+        stimulus: `
+          <div class="bg-blue-50/70 border border-blue-200 rounded-xl p-4">
+            <p class="text-xs sm:text-sm font-bold text-blue-950 mb-2">Cermati informasi mengenai ragam istilah aturan gotong royong di berbagai daerah Indonesia berikut!</p>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              Di lingkungan desa atau kelurahan, aturan hidup bersama sering diwujudkan melalui tradisi gotong royong membersihkan saluran air atau memperbaiki jalan kampung. Di Provinsi Riau tradisi gotong royong menggarap ladang dikenal dengan istilah <em>batobo</em>, sedangkan di Daerah Istimewa Yogyakarta dikenal dengan sebutan <em>sambatan</em>.
+            </p>
+          </div>
+        `,
+        question: "Keberadaan istilah <em>batobo</em> di Riau dan <em>sambatan</em> di Yogyakarta menunjukkan bahwa aturan dalam kehidupan masyarakat Indonesia ....",
+        options: [
+          "tumbuh dari nilai kearifan lokal setempat dengan tujuan yang sama, yaitu memelihara kebersamaan warga",
+          "berlaku secara terpisah dan tidak memiliki keterkaitan dengan nilai persatuan dalam kehidupan bernegara",
+          "hanya diwajibkan bagi warga pendatang baru yang belum memiliki tempat tinggal tetap di desa tersebut",
+          "menggantikan seluruh peraturan tertulis yang diterbitkan oleh pemerintah kabupaten maupun pemerintah pusat"
+        ],
+        answer: [0],
+        explanation: "Meski penamaannya berbeda-beda sesuai kearifan lokal tiap daerah (batobo, sambatan, dan lainnya), tujuannya sama yakni menjaga kerukunan, ketertiban, dan gotong royong masyarakat."
+      },
+
+      // SOAL 5 (C5 - Sulit - PG)
+      {
+        id: 5,
+        subbab: "A. Peraturan di Rumahku, Sekolahku, Lingkunganku, dan Negaraku",
+        type: "pg",
+        cognitive: "C5 (Evaluasi)",
+        difficulty: "Sulit",
+        stimulus: `
+          <div class="bg-indigo-50/70 border border-indigo-200 rounded-xl p-4">
+            <p class="text-xs sm:text-sm font-bold text-indigo-950 mb-2">Cermati kasus pelanggaran tata tertib sekolah berikut ini!</p>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              Di SMP Harmoni terdapat aturan larangan mengoperasikan telepon seluler di dalam kelas selama jam pelajaran tanpa izin guru. Seorang siswa berpendapat bahwa aturan tersebut membatasi hak pribadinya untuk berkomunikasi dan mencari informasi secara bebas.
+            </p>
+          </div>
+        `,
+        question: "Evaluasi paling tepat untuk meluruskan pandangan siswa tersebut berdasarkan hakikat peraturan di sekolah adalah ....",
+        options: [
+          "aturan dibuat untuk menjaga fokus belajar bersama sehingga penggunaan ponsel tetap boleh saat diizinkan guru",
+          "hak pribadi siswa di lingkungan sekolah bersifat mutlak dan tidak dapat dibatasi oleh tata tertib apa pun",
+          "peraturan sekolah hanya mengikat siswa baru sedangkan siswa kelas akhir bebas menentukan aturan sendiri",
+          "larangan penggunaan ponsel di kelas bertujuan memutus hubungan komunikasi antara siswa dengan orang tuanya"
+        ],
+        answer: [0],
+        explanation: "Tata tertib sekolah menetapkan batasan yang jelas agar kegiatan belajar mengajar berlangsung tertib dan nyaman bagi semua siswa, tanpa menghilangkan hak akses informasi ketika dibutuhkan atas izin guru."
+      },
+
+      // ==================== SUBBAB B: PENGERTIAN & ASAS TATA URUTAN PERATURAN PERUNDANG-UNDANGAN (5 SOAL: 3 PG + 2 PGK) ====================
+
+      // SOAL 6 (C4 - Sedang - PG)
+      {
+        id: 6,
+        subbab: "B. Pengertian dan Asas Tata Urutan Peraturan Perundang-undangan",
+        type: "pg",
+        cognitive: "C4 (Analisis)",
+        difficulty: "Sedang",
+        stimulus: `
+          <div class="bg-blue-50/70 border border-blue-200 rounded-xl p-4">
+            <p class="text-xs sm:text-sm font-bold text-blue-950 mb-2">Perhatikan ilustrasi piramida hierarki peraturan perundang-undangan berdasarkan UU No. 12 Tahun 2011 jo. UU No. 13 Tahun 2022 berikut!</p>
+            <div class="flex flex-col items-center">
+              <svg class="w-full max-w-md h-56" viewBox="0 0 380 225" fill="none">
+                <!-- 1. UUD 1945 -->
+                <polygon points="190,6 232,34 148,34" fill="#1e3a8a"/>
+                <text x="190" y="28" font-size="7.2" font-weight="bold" fill="#ffffff" text-anchor="middle">1. UUD NRI 1945</text>
+                <!-- 2. TAP MPR -->
+                <polygon points="148,37 232,37 254,64 126,64" fill="#1d4ed8"/>
+                <text x="190" y="54" font-size="7.5" font-weight="bold" fill="#ffffff" text-anchor="middle">2. Ketetapan MPR (Tap MPR)</text>
+                <!-- 3. UU / Perppu -->
+                <polygon points="126,67 254,67 276,94 104,94" fill="#2563eb"/>
+                <text x="190" y="84" font-size="7.5" font-weight="bold" fill="#ffffff" text-anchor="middle">3. Undang-Undang (UU) / Perppu</text>
+                <!-- 4. PP -->
+                <polygon points="104,97 276,97 298,124 82,124" fill="#0284c7"/>
+                <text x="190" y="114" font-size="7.5" font-weight="bold" fill="#ffffff" text-anchor="middle">4. Peraturan Pemerintah (PP)</text>
+                <!-- 5. Perpres -->
+                <polygon points="82,127 298,127 320,154 60,154" fill="#0ea5e9"/>
+                <text x="190" y="144" font-size="7.5" font-weight="bold" fill="#ffffff" text-anchor="middle">5. Peraturan Presiden (Perpres)</text>
+                <!-- 6. Perda Provinsi -->
+                <polygon points="60,157 320,157 342,184 38,184" fill="#60a5fa"/>
+                <text x="190" y="174" font-size="7.5" font-weight="bold" fill="#1e3a8a" text-anchor="middle">6. Peraturan Daerah Provinsi (Perda Provinsi)</text>
+                <!-- 7. Perda Kab/Kota -->
+                <polygon points="38,187 342,187 364,214 16,214" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+                <text x="190" y="204" font-size="7.5" font-weight="bold" fill="#1e3a8a" text-anchor="middle">7. Peraturan Daerah Kabupaten/Kota</text>
+              </svg>
+              <span class="block text-[10px] text-slate-500 mt-1">Ilustrasi Piramida Hierarki Peraturan Perundang-undangan (Adaptasi Pusdik MKRI, 2021)</span>
+            </div>
+          </div>
+        `,
+        question: "Prinsip utama yang terkandung dalam susunan piramida berjenjang pada ilustrasi di atas adalah ....",
+        options: [
+          "peraturan yang berada di tingkat bawah tidak boleh bertentangan dengan peraturan di atasnya",
+          "peraturan daerah kabupaten memiliki kekuatan hukum lebih tinggi daripada peraturan presiden",
+          "ketetapan MPR dapat dibatalkan secara sepihak oleh peraturan pemerintah apabila dianggap mendesak",
+          "setiap peraturan perundang-undangan berdiri sendiri tanpa saling terikat dalam satu sistem hukum"
+        ],
+        answer: [0],
+        explanation: "Hierarki peraturan perundang-undangan mengandung prinsip bahwa aturan yang bersifat lebih rendah (inferior) tidak boleh bertentangan dengan aturan yang lebih tinggi (superior) di atasnya."
+      },
+
+      // SOAL 7 (C4 - Sulit - PG)
+      {
+        id: 7,
+        subbab: "B. Pengertian dan Asas Tata Urutan Peraturan Perundang-undangan",
+        type: "pg",
+        cognitive: "C4 (Analisis)",
+        difficulty: "Sulit",
+        stimulus: `
+          <div class="bg-white border border-blue-200 rounded-xl p-4 overflow-x-auto">
+            <p class="text-xs sm:text-sm font-bold text-blue-950 mb-2">Perhatikan tabel asas-asas pembentukan peraturan perundang-undangan menurut Pasal 5 UU No. 12 Tahun 2011 berikut!</p>
+            <table class="w-full text-xs sm:text-sm text-left border-collapse">
+              <thead>
+                <tr class="bg-blue-100 text-blue-950">
+                  <th class="p-2 border border-blue-200">Nama Asas</th>
+                  <th class="p-2 border border-blue-200">Makna Ketentuan</th>
+                </tr>
+              </thead>
+              <tbody class="text-slate-700">
+                <tr>
+                  <td class="p-2 border border-blue-200 font-semibold">Kelembagaan / Organ Pembentuk</td>
+                  <td class="p-2 border border-blue-200">Harus dibuat oleh lembaga negara atau pejabat yang berwenang</td>
+                </tr>
+                <tr class="bg-blue-50/40">
+                  <td class="p-2 border border-blue-200 font-semibold">Dapat Dilaksanakan</td>
+                  <td class="p-2 border border-blue-200">Memperhatikan efektivitas aturan di masyarakat secara filosofis, sosiologis, dan yuridis</td>
+                </tr>
+                <tr>
+                  <td class="p-2 border border-blue-200 font-semibold">Kejelasan Rumusan</td>
+                  <td class="p-2 border border-blue-200">Memenuhi syarat teknis sistematika, pemilihan kata, istilah, dan bahasa hukum yang mudah dipahami</td>
+                </tr>
+                <tr class="bg-blue-50/40">
+                  <td class="p-2 border border-blue-200 font-semibold">Keterbukaan</td>
+                  <td class="p-2 border border-blue-200">Transparan di seluruh tahapan mulai perencanaan, penyusunan, pembahasan, hingga pengundangan</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        `,
+        question: "Apabila sebuah rancangan peraturan daerah disusun secara diam-diam tanpa pernah diumumkan kepada masyarakat maupun membuka ruang dengar pendapat publik, pembentukan aturan tersebut melanggar asas ....",
+        options: [
+          "keterbukaan karena seluruh tahapan penyusunan peraturan wajib bersifat transparan kepada warga",
+          "kejelasan rumusan karena tidak mencantumkan istilah hukum asing di dalam batang tubuh peraturan",
+          "organ pembentuk karena disusun bersama oleh kepala daerah dan dewan perwakilan rakyat daerah",
+          "kedayagunaan karena peraturan daerah hanya ditujukan untuk mengatur ketertiban lalu lintas jalan"
+        ],
+        answer: [0],
+        explanation: "Asas keterbukaan mewajibkan proses pembentukan peraturan perundang-undangan bersifat transparan mulai dari perencanaan, penyusunan, pembahasan, pengesahan, hingga pengundangan agar masyarakat dapat memberi masukan."
+      },
+
+      // SOAL 8 (C4 - Sulit - PGK)
+      {
+        id: 8,
+        subbab: "B. Pengertian dan Asas Tata Urutan Peraturan Perundang-undangan",
+        type: "pgk",
+        cognitive: "C4 (Analisis)",
+        difficulty: "Sulit",
+        instructionText: "PILIHAN GANDA KOMPLEKS — Pilihlah dua pernyataan yang paling tepat!",
+        stimulus: `
+          <div class="bg-sky-50/70 border border-sky-200 rounded-xl p-4">
+            <p class="text-xs sm:text-sm font-bold text-sky-950 mb-2">Cermati ketentuan Pasal 1 ayat (3) UUD NRI Tahun 1945 dan sistem hukum nasional berikut!</p>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              Pasal 1 ayat (3) UUD NRI Tahun 1945 menegaskan bahwa <em>"Negara Indonesia adalah negara hukum."</em> Untuk menjamin kepastian hukum tersebut, seluruh peraturan perundang-undangan disusun secara berjenjang dan diperbarui melalui UU No. 12 Tahun 2011, UU No. 15 Tahun 2019, hingga UU No. 13 Tahun 2022.
+            </p>
+          </div>
+        `,
+        question: "Berdasarkan paparan di atas, pilihlah dua alasan utama mengapa tata urutan (hierarki) peraturan perundang-undangan sangat penting bagi Indonesia!",
+        options: [
+          "Mencegah terjadinya aturan yang saling tumpang tindih atau bertentangan antara pusat dan daerah",
+          "Memberikan kepastian pedoman hukum bagi penyelenggara negara maupun seluruh warga negara",
+          "Membatasi kewenangan pemerintah daerah agar tidak dapat membuat peraturan daerah sama sekali",
+          "Menjadikan seluruh peraturan menteri berkedudukan sejajar dengan Undang-Undang Dasar 1945"
+        ],
+        answer: [0, 1],
+        explanation: "Pernyataan 1 dan 2 tepat: tata urutan peraturan mencegah tumpang tindih regulasi dan mewujudkan kepastian hukum dalam negara hukum (Pasal 1 ayat 3 UUD NRI Tahun 1945)."
+      },
+
+      // SOAL 9 (C5 - Sangat Sulit - PG)
+      {
+        id: 9,
+        subbab: "B. Pengertian dan Asas Tata Urutan Peraturan Perundang-undangan",
+        type: "pg",
+        cognitive: "C5 (Evaluasi)",
+        difficulty: "Sangat Sulit",
+        stimulus: `
+          <div class="bg-indigo-50/70 border border-indigo-200 rounded-xl p-4">
+            <p class="text-xs sm:text-sm font-bold text-indigo-950 mb-2">Cermati studi kasus permasalahan penyusunan regulasi berikut!</p>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              Sebuah peraturan baru diterbitkan dengan bahasa hukum yang sangat berbelit-belit serta menggunakan istilah yang bermakna ganda (multitafsir), sehingga petugas di lapangan maupun warga masyarakat bingung menerapkan ketentuan tersebut.
+            </p>
+          </div>
+        `,
+        question: "Evaluasi paling tepat terhadap kondisi peraturan tersebut berdasarkan asas pembentukan peraturan perundang-undangan adalah ....",
+        options: [
+          "peraturan tersebut tidak memenuhi asas kejelasan rumusan sehingga berpotensi menimbulkan salah tafsir",
+          "peraturan tersebut sudah sah berlaku efektif selama ditetapkan oleh pejabat negara yang berwenang",
+          "istilah bermakna ganda sengaja dibuat agar aparat penegak hukum bebas menafsirkan sanksi pidana",
+          "masyarakat wajib memahami sendiri makna bahasa hukum tanpa perlu perbaikan rumusan peraturan"
+        ],
+        answer: [0],
+        explanation: "Asas kejelasan rumusan mensyaratkan setiap peraturan memiliki sistematika, pilihan kata, istilah, dan bahasa hukum yang jelas serta mudah dimengerti agar tidak menimbulkan interpretasi beragam di masyarakat."
+      },
+
+      // SOAL 10 (C4 - Sedang - PGK)
+      {
+        id: 10,
+        subbab: "B. Pengertian dan Asas Tata Urutan Peraturan Perundang-undangan",
+        type: "pgk",
+        cognitive: "C4 (Analisis)",
+        difficulty: "Sedang",
+        instructionText: "PILIHAN GANDA KOMPLEKS — Pilihlah tiga pernyataan yang paling tepat!",
+        stimulus: `
+          <div class="bg-blue-50/70 border border-blue-200 rounded-xl p-4">
+            <p class="text-xs sm:text-sm font-bold text-blue-950 mb-2">Cermati uraian mengenai asas 'kedayagunaan dan kehasilgunaan' serta asas 'dapat dilaksanakan' dalam pembentukan aturan berikut!</p>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              Setiap peraturan perundang-undangan dibuat karena benar-benar dibutuhkan dan bermanfaat dalam mengatur kehidupan bermasyarakat (asas kedayagunaan dan kehasilgunaan), serta memperhitungkan efektivitas pelaksanaannya secara filosofis, sosiologis, dan yuridis (asas dapat dilaksanakan).
+            </p>
+          </div>
+        `,
+        question: "Berdasarkan kedua asas tersebut, pilihlah tiga ciri peraturan yang berkualitas dan efektif diterapkan!",
+        options: [
+          "Disusun berdasarkan kebutuhan nyata masyarakat untuk memecahkan persoalan sosial yang sedang dihadapi",
+          "Selaras dengan nilai-nilai Pancasila (filosofis), kondisi budaya warga (sosiologis), dan hukum berlaku (yuridis)",
+          "Memberikan manfaat langsung bagi terciptanya ketertiban, keamanan, dan kesejahteraan warga negara",
+          "Dibuat sebanyak mungkin setiap bulan meskipun belum memiliki sarana pendukung pelaksanaan di lapangan"
+        ],
+        answer: [0, 1, 2],
+        explanation: "Pernyataan 1, 2, dan 3 mencerminkan asas kedayagunaan/kehasilgunaan dan asas dapat dilaksanakan secara filosofis, sosiologis, dan yuridis."
+      },
+
+      // ==================== SUBBAB C: JENIS DAN TATA URUTAN PERATURAN PERUNDANG-UNDANGAN (7 SOAL: 5 PG + 2 PGK) ====================
+
+      // SOAL 11 (C4 - Sulit - PG - Bagan Proses RUU menjadi UU)
+      {
+        id: 11,
+        subbab: "C. Jenis dan Tata Urutan Peraturan Perundang-undangan",
+        type: "pg",
+        cognitive: "C4 (Analisis)",
+        difficulty: "Sulit",
+        stimulus: `
+          <div class="bg-white border border-blue-200 rounded-xl p-4">
+            <p class="text-xs sm:text-sm font-bold text-blue-950 mb-2">Perhatikan bagan alur pembentukan Rancangan Undang-Undang (RUU) menjadi Undang-Undang (UU) berikut!</p>
+            <svg class="w-full max-w-lg h-44 mx-auto" viewBox="0 0 430 175" fill="none">
+              <rect width="430" height="175" rx="10" fill="#eff6ff"/>
+              <!-- Pengusul -->
+              <rect x="16" y="24" width="96" height="32" rx="6" fill="#2563eb"/>
+              <text x="64" y="43" font-size="8" font-weight="bold" fill="#ffffff" text-anchor="middle">DPR / Presiden / DPD*</text>
+              <line x1="112" y1="40" x2="144" y2="40" stroke="#1d4ed8" stroke-width="2"/>
+              <polygon points="144,36 152,40 144,44" fill="#1d4ed8"/>
+              <!-- Pembahasan Bersama -->
+              <rect x="152" y="18" width="124" height="44" rx="6" fill="#1e40af"/>
+              <text x="214" y="37" font-size="7.8" font-weight="bold" fill="#ffffff" text-anchor="middle">Pembahasan Bersama</text>
+              <text x="214" y="49" font-size="7.2" fill="#bae6fd" text-anchor="middle">DPR &amp; Presiden (Menteri)</text>
+              <line x1="276" y1="40" x2="306" y2="40" stroke="#1d4ed8" stroke-width="2"/>
+              <polygon points="306,36 314,40 306,44" fill="#1d4ed8"/>
+              <!-- Pengesahan -->
+              <rect x="314" y="20" width="100" height="40" rx="6" fill="#0284c7"/>
+              <text x="364" y="38" font-size="7.5" font-weight="bold" fill="#ffffff" text-anchor="middle">Pengesahan UU</text>
+              <text x="364" y="49" font-size="6.8" fill="#e0f2fe" text-anchor="middle">oleh Presiden</text>
+              <!-- Catatan 30 Hari -->
+              <rect x="44" y="84" width="342" height="58" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.2"/>
+              <text x="215" y="102" font-size="7.5" font-weight="bold" fill="#1e3a8a" text-anchor="middle">Ketentuan Pasal 20 ayat (5) UUD NRI Tahun 1945:</text>
+              <text x="215" y="116" font-size="7.2" fill="#1e40af" text-anchor="middle">Apabila RUU yang telah disetujui bersama tidak disahkan Presiden dalam 30 hari,</text>
+              <text x="215" y="128" font-size="7.2" font-weight="bold" fill="#1e3a8a" text-anchor="middle">RUU tersebut sah menjadi UU dan wajib diundangkan.</text>
+              <text x="215" y="162" font-size="7" fill="#475569" text-anchor="middle">*DPD mengajukan RUU tertentu terkait daerah (Pasal 22D) | Sumber: Sosialisasi MPR RI</text>
+            </svg>
+          </div>
+        `,
+        question: "Berdasarkan bagan proses pembentukan undang-undang di atas, kesimpulan paling tepat mengenai hubungan DPR dan Presiden dalam membentuk UU adalah ....",
+        options: [
+          "undang-undang hanya dapat lahir apabila terdapat persetujuan bersama antara DPR dan Presiden",
+          "Presiden dapat mengesahkan sendiri RUU menjadi undang-undang tanpa pembahasan dengan DPR",
+          "DPD memiliki wewenang penuh menetapkan undang-undang APBN tanpa persetujuan DPR maupun Presiden",
+          "apabila Presiden belum menandatangani RUU lewat 30 hari maka RUU otomatis batal demi hukum"
+        ],
+        answer: [0],
+        explanation: "Sesuai bagan dan Pasal 20 UUD NRI Tahun 1945, setiap RUU dibahas oleh DPR dan Presiden untuk mendapat persetujuan bersama. Jika tidak mendapat persetujuan bersama, RUU tidak boleh diajukan lagi pada masa sidang itu."
+      },
+
+      // SOAL 12 (C5 - Sangat Sulit - PG)
+      {
+        id: 12,
+        subbab: "C. Jenis dan Tata Urutan Peraturan Perundang-undangan",
+        type: "pg",
+        cognitive: "C5 (Evaluasi)",
+        difficulty: "Sangat Sulit",
+        stimulus: `
+          <div class="bg-sky-50/70 border border-sky-200 rounded-xl p-4">
+            <p class="text-xs sm:text-sm font-bold text-sky-950 mb-2">Cermati informasi mengenai penerbitan Peraturan Pemerintah Pengganti Undang-Undang (Perppu) berikut!</p>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              Karena penyusunan Undang-Undang memerlukan tahapan panjang dan waktu lama, dalam kondisi <em>hal ihwal kegentingan yang memaksa</em> (seperti lonjakan kekerasan seksual terhadap anak pada tahun 2016 atau darurat pandemi Covid-19 tahun 2020), Presiden berhak menetapkan Perppu sebagai payung hukum cepat yang kedudukannya setara dengan UU. Namun, Perppu tersebut wajib diajukan ke DPR pada persidangan berikutnya.
+            </p>
+          </div>
+        `,
+        question: "Mengapa UUD NRI Tahun 1945 mewajibkan Perppu yang ditetapkan Presiden tetap harus mendapat persetujuan DPR pada masa sidang berikutnya?",
+        options: [
+          "mencegah penyalahgunaan kekuasaan darurat oleh Presiden melalui fungsi pengawasan lembaga perwakilan rakyat",
+          "memberikan kesempatan kepada pemerintah daerah untuk mengubah isi Perppu sesuai kebutuhan wilayahnya",
+          "menurunkan kedudukan hukum Perppu agar berada di bawah Peraturan Pemerintah dan Peraturan Presiden",
+          "memperpanjang masa berlaku Perppu secara otomatis tanpa perlu evaluasi dari lembaga legislatif"
+        ],
+        answer: [0],
+        explanation: "Sesuai mekanisme <em>checks and balances</em> (Pasal 22 UUD NRI Tahun 1945), kewenangan darurat Presiden menetapkan Perppu diawasi oleh DPR: jika disetujui menjadi UU, namun jika ditolak DPR maka Perppu wajib dicabut."
+      },
+
+      // SOAL 13 (C4 - Sedang - PG)
+      {
+        id: 13,
+        subbab: "C. Jenis dan Tata Urutan Peraturan Perundang-undangan",
+        type: "pg",
+        cognitive: "C4 (Analisis)",
+        difficulty: "Sedang",
+        stimulus: `
+          <div class="bg-white border border-blue-200 rounded-xl p-4 overflow-x-auto">
+            <p class="text-xs sm:text-sm font-bold text-blue-950 mb-2">Perhatikan tabel perbandingan antara Peraturan Pemerintah (PP), Peraturan Presiden (Perpres), dan Keputusan Presiden (Keppres) berikut!</p>
+            <table class="w-full text-xs sm:text-sm text-left border-collapse">
+              <thead>
+                <tr class="bg-blue-100 text-blue-950">
+                  <th class="p-2 border border-blue-200">Jenis Aturan</th>
+                  <th class="p-2 border border-blue-200">Dasar &amp; Fungsi Utama</th>
+                  <th class="p-2 border border-blue-200">Sifat Keberlakuan</th>
+                </tr>
+              </thead>
+              <tbody class="text-slate-700">
+                <tr>
+                  <td class="p-2 border border-blue-200 font-semibold">Peraturan Pemerintah (PP)</td>
+                  <td class="p-2 border border-blue-200">Menjalankan perintah Undang-Undang secara teknis dan rinci</td>
+                  <td class="p-2 border border-blue-200">Umum (mengikat seluruh warga/pihak terkait)</td>
+                </tr>
+                <tr class="bg-blue-50/40">
+                  <td class="p-2 border border-blue-200 font-semibold">Peraturan Presiden (Perpres)</td>
+                  <td class="p-2 border border-blue-200">Menjalankan perintah aturan lebih tinggi atau kekuasaan pemerintahan</td>
+                  <td class="p-2 border border-blue-200">Umum (berlaku luas secara nasional)</td>
+                </tr>
+                <tr>
+                  <td class="p-2 border border-blue-200 font-semibold">Keputusan Presiden (Keppres)</td>
+                  <td class="p-2 border border-blue-200">Penetapan administratif seperti pengangkatan pejabat atau gugus tugas</td>
+                  <td class="p-2 border border-blue-200">Khusus (mengikat subjek tertentu yang disebut)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        `,
+        question: "Perbedaan mendasar antara Peraturan Pemerintah (PP) dengan Peraturan Presiden (Perpres) berdasarkan tabel di atas adalah ....",
+        options: [
+          "PP hanya diterbitkan untuk menjalankan perintah UU yang sudah ada, sedangkan Perpres juga dapat menjalankan kekuasaan pemerintahan",
+          "PP ditetapkan oleh Dewan Perwakilan Rakyat, sedangkan Perpres ditetapkan oleh Mahkamah Agung secara mandiri",
+          "PP hanya berlaku khusus bagi pejabat kementerian, sedangkan Perpres berlaku untuk seluruh warga negara asing",
+          "PP menempati urutan paling atas dalam piramida hukum, sedangkan Perpres berada di bawah peraturan daerah"
+        ],
+        answer: [0],
+        explanation: "PP hanya akan dikeluarkan jika sudah ada Undang-Undangnya guna menjabarkan petunjuk teknis UU tersebut, sedangkan Perpres dapat diterbitkan untuk menjalankan perintah aturan di atasnya maupun menyelenggarakan kekuasaan pemerintahan."
+      },
+
+      // SOAL 14 (C4 - Sulit - PGK)
+      {
+        id: 14,
+        subbab: "C. Jenis dan Tata Urutan Peraturan Perundang-undangan",
+        type: "pgk",
+        cognitive: "C4 (Analisis)",
+        difficulty: "Sulit",
+        instructionText: "PILIHAN GANDA KOMPLEKS — Pilihlah dua pernyataan yang paling tepat!",
+        stimulus: `
+          <div class="bg-blue-50/70 border border-blue-200 rounded-xl p-4">
+            <p class="text-xs sm:text-sm font-bold text-blue-950 mb-2">Perhatikan bagan empat tahapan penerbitan Peraturan Daerah (Perda) berikut!</p>
+            <div class="grid grid-cols-1 sm:grid-cols-4 gap-2 text-center text-xs">
+              <div class="p-2.5 rounded-xl bg-white border border-blue-300">
+                <div class="font-extrabold text-blue-900">1. Perencanaan</div>
+                <p class="text-slate-600 mt-1">Identifikasi masalah, naskah akademis, dan draf Raperda.</p>
+              </div>
+              <div class="p-2.5 rounded-xl bg-white border border-blue-300">
+                <div class="font-extrabold text-blue-900">2. Pembahasan</div>
+                <p class="text-slate-600 mt-1">Rapat kerja DPRD bersama Kepala Daerah &amp; dengar pendapat publik.</p>
+              </div>
+              <div class="p-2.5 rounded-xl bg-white border border-blue-300">
+                <div class="font-extrabold text-blue-900">3. Pengesahan</div>
+                <p class="text-slate-600 mt-1">Ditandatangani Kepala Daerah &amp; diundangkan Sekretaris Daerah.</p>
+              </div>
+              <div class="p-2.5 rounded-xl bg-blue-700 text-white border border-blue-900">
+                <div class="font-extrabold">4. Penyebarluasan</div>
+                <p class="text-blue-100 mt-1">Pemda wajib menyosialisasikan agar diketahui &amp; mengikat warga.</p>
+              </div>
+            </div>
+          </div>
+        `,
+        question: "Berdasarkan bagan alur penerbitan Perda di atas, pilihlah dua kesimpulan yang paling tepat!",
+        options: [
+          "Rancangan Perda dapat diusulkan oleh DPRD maupun Kepala Daerah lalu dibahas bersama hingga disetujui",
+          "Tahap penyebarluasan wajib dilakukan agar masyarakat mengetahui isi Perda sebelum menerapkannya",
+          "Dalam bentuk negara kesatuan Indonesia, Perda bebas mengatur hal yang bertentangan dengan undang-undang",
+          "Peraturan Daerah Kabupaten/Kota disahkan langsung oleh Presiden tanpa melibatkan DPRD setempat"
+        ],
+        answer: [0, 1],
+        explanation: "Pernyataan 1 dan 2 benar sesuai proses pembentukan Perda (UU No. 15 Tahun 2019). Pernyataan 3 keliru karena Indonesia adalah negara kesatuan sehingga Perda tidak boleh bertentangan dengan peraturan di atasnya."
+      },
+
+      // SOAL 15 (C3 - Sedang - PG)
+      {
+        id: 15,
+        subbab: "C. Jenis dan Tata Urutan Peraturan Perundang-undangan",
+        type: "pg",
+        cognitive: "C3 (Aplikasi)",
+        difficulty: "Sedang",
+        stimulus: `
+          <div class="bg-sky-50/70 border border-sky-200 rounded-xl p-4">
+            <p class="text-xs sm:text-sm font-bold text-sky-950 mb-2">Cermati contoh penerapan peraturan perundang-undangan dalam melindungi hak anak berikut!</p>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              Pasal 28B ayat (2) UUD NRI Tahun 1945 menjamin hak setiap anak atas perlindungan dari kekerasan dan diskriminasi. Amanat konstitusi tersebut kemudian dijabarkan secara rinci dalam UU Nomor 35 Tahun 2014 tentang Perlindungan Anak (khususnya perlindungan di satuan pendidikan) serta diperkuat melalui Perpres Nomor 101 Tahun 2022 tentang Strategi Nasional Penghapusan Kekerasan Terhadap Anak.
+            </p>
+          </div>
+        `,
+        question: "Keterkaitan berjenjang antara Pasal 28B ayat (2) UUD NRI Tahun 1945, UU Perlindungan Anak, dan Perpres No. 101 Tahun 2022 membuktikan bahwa ....",
+        options: [
+          "peraturan yang lebih rendah berfungsi menjabarkan serta melaksanakan amanat peraturan di atasnya secara operasional",
+          "peraturan presiden memiliki kedudukan lebih tinggi daripada undang-undang apabila mengatur tentang perlindungan anak",
+          "jaminan hak anak dalam UUD NRI Tahun 1945 baru berlaku sah setelah seluruh pemerintah daerah menerbitkan peraturan",
+          "undang-undang perlindungan anak dapat menghapus ketentuan pasal hak asasi manusia dalam UUD NRI Tahun 1945"
+        ],
+        answer: [0],
+        explanation: "UUD NRI Tahun 1945 memuat prinsip dasar hak anak, UU Perlindungan Anak menjabarkannya ke dalam norma hukum rinci, dan Perpres memberikan petunjuk operasional pelaksanaan kebijakan di lapangan."
+      },
+
+      // SOAL 16 (C4 - Sulit - PGK)
+      {
+        id: 16,
+        subbab: "C. Jenis dan Tata Urutan Peraturan Perundang-undangan",
+        type: "pgk",
+        cognitive: "C4 (Analisis)",
+        difficulty: "Sulit",
+        instructionText: "PILIHAN GANDA KOMPLEKS — Pilihlah tiga pernyataan yang paling tepat!",
+        stimulus: `
+          <div class="bg-indigo-50/70 border border-indigo-200 rounded-xl p-4">
+            <p class="text-xs sm:text-sm font-bold text-indigo-950 mb-2">Cermati informasi mengenai Ketetapan MPR (TAP MPR) dalam tata urutan peraturan perundang-undangan berikut!</p>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              Ketetapan MPR menempati urutan kedua tepat di bawah UUD NRI Tahun 1945. Sesuai UU No. 15 Tahun 2019, TAP MPR yang dimaksud mencakup Ketetapan MPRS dan Ketetapan MPR yang masih berlaku, salah satunya Ketetapan MPR Nomor XI/MPR/1998 tentang Penyelenggara Negara yang Bersih dan Bebas Korupsi, Kolusi, dan Nepotisme (KKN).
+            </p>
+          </div>
+        `,
+        question: "Berdasarkan paparan di atas, pilihlah tiga simpulan yang tepat mengenai kedudukan dan substansi Ketetapan MPR tersebut!",
+        options: [
+          "Ketetapan MPR berkedudukan lebih tinggi daripada Undang-Undang maupun Peraturan Pemerintah",
+          "TAP MPR No. XI/MPR/1998 menjadi landasan penting pemberantasan praktik korupsi, kolusi, dan nepotisme",
+          "Penyusunan undang-undang di bawahnya dilarang bertentangan dengan prinsip pemerintahan bersih dalam TAP MPR",
+          "Sejak reformasi tahun 1999 seluruh Ketetapan MPR dinyatakan tidak lagi masuk dalam tata urutan hukum nasional"
+        ],
+        answer: [0, 1, 2],
+        explanation: "Pernyataan 1, 2, dan 3 benar sesuai UU No. 12/2011 jo. UU No. 15/2019 yang menempatkan TAP MPR (termasuk TAP MPR No. XI/MPR/1998) pada urutan kedua setelah UUD NRI Tahun 1945."
+      },
+
+      // SOAL 17 (C6 - Sangat Sulit - PG)
+      {
+        id: 17,
+        subbab: "C. Jenis dan Tata Urutan Peraturan Perundang-undangan",
+        type: "pg",
+        cognitive: "C6 (Kreasi)",
+        difficulty: "Sangat Sulit",
+        stimulus: `
+          <div class="bg-blue-50/70 border border-blue-200 rounded-xl p-4">
+            <p class="text-xs sm:text-sm font-bold text-blue-950 mb-2">Cermati contoh penyusunan Perda berbasis potensi daerah di Kabupaten Jayapura dan Kota Bandung berikut!</p>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              Kabupaten Jayapura menerbitkan Perda No. 8 Tahun 2016 tentang Kampung Adat untuk memperkuat peran masyarakat adat, sedangkan Kota Bandung menerbitkan Perda No. 1 Tahun 2013 tentang Rencana Induk Pembangunan Kepariwisataan Daerah untuk menggerakkan ekonomi perkotaan.
+            </p>
+          </div>
+        `,
+        question: "Jika daerah tempat tinggalmu memiliki potensi pertanian organik yang melimpah namun para petani muda kesulitan memasarkan hasil panennya, rancangan tema Perda Kabupaten/Kota yang paling tepat diusulkan adalah ....",
+        options: [
+          "Perda Perlindungan Lahan Pertanian Berkelanjutan dan Fasilitasi Pemasaran Produk Petani Lokal",
+          "Perda Larangan Pengiriman Hasil Pertanian ke Luar Provinsi agar Harga di Pasar Lokal Selalu Murah",
+          "Perda Penghapusan Mata Pelajaran Ilmu Pengetahuan Alam di Sekolah untuk Diganti Praktik Bertani",
+          "Perda Kewajiban Seluruh Pegawai Negeri Membeli Hasil Panen Pertanian dengan Harga yang Ditentukan Pedagang"
+        ],
+        answer: [0],
+        explanation: "Merancang Perda tentang perlindungan lahan pertanian berkelanjutan dan fasilitasi pemasaran produk lokal sesuai dengan kebutuhan daerah, selaras dengan UU Pangan dan Pasal 33 UUD NRI Tahun 1945 (C6)."
+      },
+
+      // ==================== SUBBAB D: IMPLEMENTASI PERATURAN PERUNDANG-UNDANGAN (4 SOAL: 3 PG + 1 PGK) ====================
+
+      // SOAL 18 (C4 - Sedang - PG)
+      {
+        id: 18,
+        subbab: "D. Implementasi Peraturan Perundang-undangan",
+        type: "pg",
+        cognitive: "C4 (Analisis)",
+        difficulty: "Sedang",
+        stimulus: `
+          <div class="bg-white border border-blue-200 rounded-xl p-4">
+            <p class="text-xs sm:text-sm font-bold text-blue-950 mb-2">Perhatikan bagan lima tahapan implementasi peraturan perundang-undangan di Indonesia berikut!</p>
+            <div class="grid grid-cols-1 sm:grid-cols-5 gap-2 text-center text-xs">
+              <div class="p-2.5 rounded-xl bg-blue-50 border border-blue-300">
+                <div class="font-extrabold text-blue-900">1. Pembentukan</div>
+                <p class="text-slate-600 mt-1">Inisiasi ide, perancangan, pembahasan, pengesahan.</p>
+              </div>
+              <div class="p-2.5 rounded-xl bg-blue-50 border border-blue-300">
+                <div class="font-extrabold text-blue-900">2. Pelaksanaan</div>
+                <p class="text-slate-600 mt-1">Dijalankan pemerintah &amp; lembaga terkait.</p>
+              </div>
+              <div class="p-2.5 rounded-xl bg-blue-50 border border-blue-300">
+                <div class="font-extrabold text-blue-900">3. Pengawasan</div>
+                <p class="text-slate-600 mt-1">Oleh DPR, DPD, Ombudsman, &amp; masyarakat.</p>
+              </div>
+              <div class="p-2.5 rounded-xl bg-blue-50 border border-blue-300">
+                <div class="font-extrabold text-blue-900">4. Penegakan Hukum</div>
+                <p class="text-slate-600 mt-1">Oleh Kepolisian, Kejaksaan, Hakim, Advokat.</p>
+              </div>
+              <div class="p-2.5 rounded-xl bg-blue-700 text-white border border-blue-900">
+                <div class="font-extrabold">5. Sanksi</div>
+                <p class="text-blue-100 mt-1">Denda, pidana, atau sanksi administratif.</p>
+              </div>
+            </div>
+          </div>
+        `,
+        question: "Apabila sebuah undang-undang tentang larangan pembuangan limbah industri ke sungai sudah disahkan dan dilaksanakan, namun masih ditemukan pabrik yang mencemari sungai tanpa ditindak, tahapan implementasi yang perlu diperkuat adalah ....",
+        options: [
+          "pengawasan serta penegakan hukum dan pemberian sanksi tegas terhadap pelanggar aturan",
+          "pembentukan ulang undang-undang baru dengan menghapus seluruh sanksi administratif bagi pabrik",
+          "pengalihan tugas penyidikan pencemaran lingkungan sepenuhnya kepada pengurus karang taruna desa",
+          "penundaan pelaksanaan aturan lingkungan hidup hingga seluruh pabrik memperoleh keuntungan maksimal"
+        ],
+        answer: [0],
+        explanation: "Ketika aturan sudah disahkan namun masih dilanggar di lapangan, tahap pengawasan (oleh lembaga negara dan masyarakat) serta penegakan hukum dan sanksi (polisi, jaksa, hakim, instansi terkait) harus ditegakkan secara tegas."
+      },
+
+      // SOAL 19 (C4 - Sulit - PGK)
+      {
+        id: 19,
+        subbab: "D. Implementasi Peraturan Perundang-undangan",
+        type: "pgk",
+        cognitive: "C4 (Analisis)",
+        difficulty: "Sulit",
+        instructionText: "PILIHAN GANDA KOMPLEKS — Pilihlah dua pernyataan yang paling tepat!",
+        stimulus: `
+          <div class="bg-sky-50/70 border border-sky-200 rounded-xl p-4">
+            <p class="text-xs sm:text-sm font-bold text-sky-950 mb-2">Cermati peran aktif masyarakat dalam tahapan pengawasan pelaksanaan peraturan perundang-undangan berikut!</p>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              Selain diawasi oleh DPR dan DPD, pelaksanaan undang-undang dan pelayanan publik juga memerlukan pengawasan aktif dari warga masyarakat melalui saluran resmi yang tersedia, seperti DPR, DPD, lembaga peradilan, Mahkamah Konstitusi, maupun Ombudsman Republik Indonesia.
+            </p>
+          </div>
+        `,
+        question: "Pilihlah dua contoh partisipasi warga negara dalam pengawasan pelaksanaan peraturan yang sesuai dengan jalur konstitusional!",
+        options: [
+          "Melaporkan dugaan maladministrasi pelayanan publik daerah kepada lembaga Ombudsman secara disertai bukti",
+          "Menyampaikan aspirasi dan masukan evaluasi kebijakan publik melalui rapat dengar pendapat bersama anggota DPR/DPRD",
+          "Melakukan tindakan perusakan fasilitas kantor pelayanan publik apabila permohonan administrasi warga terlambat",
+          "Menyebarkan tuduhan tanpa bukti di media sosial untuk menjatuhkan nama baik petugas pelayanan masyarakat"
+        ],
+        answer: [0, 1],
+        explanation: "Pernyataan 1 (melapor ke Ombudsman) dan pernyataan 2 (menyampaikan aspirasi ke DPR/DPRD) adalah wujud pengawasan warga negara yang sah dan konstruktif terhadap pelaksanaan peraturan."
+      },
+
+      // SOAL 20 (C3 - Sedang - PG)
+      {
+        id: 20,
+        subbab: "D. Implementasi Peraturan Perundang-undangan",
+        type: "pg",
+        cognitive: "C3 (Aplikasi)",
+        difficulty: "Sedang",
+        stimulus: `
+          <div class="bg-blue-50/70 border border-blue-200 rounded-xl p-4">
+            <p class="text-xs sm:text-sm font-bold text-blue-950 mb-2">Perhatikan ilustrasi implementasi peraturan di lingkungan sekolah berikut!</p>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              Pada awal tahun ajaran baru, pihak SMP Tunas Bangsa menyusun buku panduan tata tertib sekolah lalu mengundang orang tua dan perwakilan siswa untuk menyosialisasikan isi aturan beserta tujuan pembinaan karakternya agar dipahami bersama.
+            </p>
+          </div>
+        `,
+        question: "Langkah sekolah mengadakan sosialisasi tata tertib kepada siswa dan orang tua bertujuan agar ....",
+        options: [
+          "seluruh warga sekolah dan orang tua memahami aturan secara jelas sehingga tercipta kerja sama pembinaan disiplin",
+          "orang tua siswa mengambil alih seluruh tugas guru dalam mengawasi kedisiplinan belajar di ruang kelas",
+          "pihak sekolah dapat langsung menjatuhkan sanksi berat tanpa perlu memberikan peringatan atau bimbingan",
+          "tata tertib sekolah hanya berlaku bagi siswa baru sementara siswa kelas VIII dan IX dibebaskan dari aturan"
+        ],
+        answer: [0],
+        explanation: "Sosialisasi aturan kepada siswa dan orang tua merupakan tahap awal implementasi peraturan di sekolah agar semua pihak memahami hak, kewajiban, serta bekerja sama mewujudkan ketertiban."
+      },
+
+      // SOAL 21 (C5 - Sangat Sulit - PG)
+      {
+        id: 21,
+        subbab: "D. Implementasi Peraturan Perundang-undangan",
+        type: "pg",
+        cognitive: "C5 (Evaluasi)",
+        difficulty: "Sangat Sulit",
+        stimulus: `
+          <div class="bg-indigo-50/70 border border-indigo-200 rounded-xl p-4">
+            <p class="text-xs sm:text-sm font-bold text-indigo-950 mb-2">Cermati perbedaan tujuan pemberian sanksi dalam implementasi peraturan berikut!</p>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              Dalam implementasi peraturan perundang-undangan, sanksi dapat berupa denda, pidana, atau sanksi administratif. Di lingkungan sekolah, sanksi tata tertib dirancang bersifat edukatif (seperti teguran lisan, refleksi tertulis, atau tugas sosial membersihkan lingkungan sekolah) agar siswa menyadari kekeliruannya.
+            </p>
+          </div>
+        `,
+        question: "Evaluasi paling tepat mengenai penerapan sanksi edukatif di sekolah dibandingkan sanksi yang mempermalukan siswa di depan umum adalah ....",
+        options: [
+          "sanksi edukatif menumbuhkan kesadaran tanggung jawab tanpa merendahkan martabat kemanusiaan peserta didik",
+          "sanksi edukatif kurang efektif karena pelajar hanya akan patuh apabila dipermalukan di hadapan teman-temannya",
+          "pemberian sanksi di sekolah tidak diperlukan sama sekali karena semua siswa sudah memiliki kesadaran tinggi",
+          "sanksi yang mempermalukan siswa lebih sesuai dengan nilai hak asasi manusia dalam UUD NRI Tahun 1945"
+        ],
+        answer: [0],
+        explanation: "Sanksi edukatif membangun efek jera sekaligus membina karakter tanggung jawab tanpa melanggar martabat kemanusiaan dan perlindungan anak (Pasal 28B ayat 2 UUD NRI Tahun 1945)."
+      },
+
+      // ==================== SUBBAB E: KOMITMEN PENERAPAN TATA URUTAN PERATURAN PERUNDANG-UNDANGAN (4 SOAL: 3 PG + 1 PGK) ====================
+
+      // SOAL 22 (C4 - Sulit - PG - Grafik Data Kemenkumham 42.161 Peraturan)
+      {
+        id: 22,
+        subbab: "E. Komitmen Penerapan Tata Urutan Peraturan Perundang-undangan",
+        type: "pg",
+        cognitive: "C4 (Analisis)",
+        difficulty: "Sulit",
+        stimulus: `
+          <div class="bg-white border border-blue-200 rounded-xl p-4">
+            <p class="text-xs sm:text-sm font-bold text-blue-950 mb-2">Amati grafik komposisi 42.161 peraturan yang tercatat di Indonesia per Agustus 2022 berdasarkan data Kementerian Hukum dan HAM berikut!</p>
+            <svg class="w-full max-w-lg h-44 mx-auto" viewBox="0 0 430 175" fill="none">
+              <rect width="430" height="175" rx="10" fill="#eff6ff"/>
+              <line x1="150" y1="22" x2="150" y2="145" stroke="#1e3a8a" stroke-width="1.5"/>
+              <!-- 1. Peraturan Menteri: 17.468 -->
+              <text x="144" y="42" font-size="8.5" font-weight="bold" fill="#1e293b" text-anchor="end">Peraturan Menteri</text>
+              <rect x="150" y="31" width="210" height="16" rx="4" fill="#1d4ed8"/>
+              <text x="365" y="42" font-size="8.5" font-weight="bold" fill="#1e3a8a">17.468</text>
+              <!-- 2. Peraturan Daerah: 15.982 -->
+              <text x="144" y="72" font-size="8.5" font-weight="bold" fill="#1e293b" text-anchor="end">Peraturan Daerah</text>
+              <rect x="150" y="61" width="192" height="16" rx="4" fill="#2563eb"/>
+              <text x="347" y="72" font-size="8.5" font-weight="bold" fill="#1e3a8a">15.982</text>
+              <!-- 3. Peraturan LPNK: 4.711 -->
+              <text x="144" y="102" font-size="8.5" font-weight="bold" fill="#1e293b" text-anchor="end">Peraturan LPNK</text>
+              <rect x="150" y="91" width="57" height="16" rx="4" fill="#0284c7"/>
+              <text x="212" y="102" font-size="8.5" font-weight="bold" fill="#1e3a8a">4.711</text>
+              <!-- 4. Peraturan Pusat: 4.000 -->
+              <text x="144" y="132" font-size="8.5" font-weight="bold" fill="#1e293b" text-anchor="end">Peraturan Pusat</text>
+              <rect x="150" y="121" width="48" height="16" rx="4" fill="#3b82f6"/>
+              <text x="203" y="132" font-size="8.5" font-weight="bold" fill="#1e3a8a">4.000</text>
+              <text x="215" y="164" font-size="7.5" fill="#1e40af" text-anchor="middle">Sumber: Data Regulasi Kemenkumham RI (Agustus 2022)</text>
+            </svg>
+          </div>
+        `,
+        question: "Melihat tingginya jumlah peraturan di Indonesia mencapai 42.161 regulasi (didominasi Peraturan Menteri 17.468 dan Peraturan Daerah 15.982), komitmen utama yang harus dijalankan pemerintah agar tidak terjadi tumpang tindih aturan adalah ....",
+        options: [
+          "melakukan koordinasi terpadu serta analisis dan evaluasi berkala untuk menyederhanakan aturan yang tumpang tindih",
+          "menghentikan seluruh pembuatan undang-undang baru selama sepuluh tahun tanpa mengevaluasi peraturan lama",
+          "membebaskan setiap kementerian dan pemerintah daerah menerbitkan aturan sendiri tanpa perlu harmonisasi",
+          "menghapus seluruh peraturan daerah agar masyarakat hanya berpedoman pada peraturan menteri secara nasional"
+        ],
+        answer: [0],
+        explanation: "Sesuai komitmen penerapan tata urutan peraturan perundang-undangan, pembentukan peraturan harus terkoordinasi dan konsisten serta dilakukan analisis dan evaluasi berkala agar tidak terjadi tumpang tindih (obesitas regulasi)."
+      },
+
+      // SOAL 23 (C4 - Sulit - PGK)
+      {
+        id: 23,
+        subbab: "E. Komitmen Penerapan Tata Urutan Peraturan Perundang-undangan",
+        type: "pgk",
+        cognitive: "C4 (Analisis)",
+        difficulty: "Sulit",
+        instructionText: "PILIHAN GANDA KOMPLEKS — Pilihlah tiga pernyataan yang paling tepat!",
+        stimulus: `
+          <div class="bg-blue-50/70 border border-blue-200 rounded-xl p-4">
+            <p class="text-xs sm:text-sm font-bold text-blue-950 mb-2">Cermati empat pilar komitmen penerapan tata urutan peraturan perundang-undangan di Indonesia berikut!</p>
+            <ul class="text-xs sm:text-sm text-slate-700 space-y-1 list-disc pl-5">
+              <li>Pembentukan peraturan dilakukan secara terkoordinasi dan konsisten agar tidak tumpang tindih.</li>
+              <li>Penyusunan RUU dilakukan secara terbuka dan partisipatif melibatkan masyarakat, akademisi, serta praktisi.</li>
+              <li>Analisis dan evaluasi peraturan dilakukan secara berkala agar tetap relevan dengan perkembangan zaman.</li>
+              <li>Pengawasan dan penegakan hukum dilakukan secara tegas, adil, dan tanpa pandang bulu.</li>
+            </ul>
+          </div>
+        `,
+        question: "Berdasarkan keempat komitmen di atas, pilihlah tiga dampak positif apabila komitmen tersebut dijalankan secara konsisten!",
+        options: [
+          "Meningkatnya kepercayaan publik terhadap sistem hukum karena keadilan ditegakkan tanpa pandang bulu",
+          "Kualitas undang-undang semakin baik karena menyerap masukan objektif dari akademisi dan masyarakat",
+          "Aturan hukum yang sudah usang dapat segera diperbarui sesuai kebutuhan zaman melalui evaluasi berkala",
+          "Proses penyusunan undang-undang menjadi tertutup sehingga masyarakat tidak perlu mengetahui tahapannya"
+        ],
+        answer: [0, 1, 2],
+        explanation: "Pernyataan 1, 2, dan 3 tepat sesuai empat komitmen penerapan tata urutan peraturan perundang-undangan di Indonesia."
+      },
+
+      // SOAL 24 (C5 - Sulit - PG)
+      {
+        id: 24,
+        subbab: "E. Komitmen Penerapan Tata Urutan Peraturan Perundang-undangan",
+        type: "pg",
+        cognitive: "C5 (Evaluasi)",
+        difficulty: "Sulit",
+        stimulus: `
+          <div class="bg-sky-50/70 border border-sky-200 rounded-xl p-4">
+            <p class="text-xs sm:text-sm font-bold text-sky-950 mb-2">Cermati kasus penegakan aturan di jalan raya berikut ini!</p>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              Saat terjadi kemacetan panjang di jalan raya, dua pengendara sepeda motor nekat melintas di atas trotoar pejalan kaki. Salah seorang pelanggar meminta dibebaskan dari sanksi tilang karena mengaku memiliki kerabat pejabat di instansi daerah, sementara pengendara lainnya tetap ditilang oleh petugas.
+            </p>
+          </div>
+        `,
+        question: "Evaluasi paling tepat terhadap tindakan pelanggar yang meminta perlakuan istimewa tersebut ditinjau dari komitmen penegakan hukum di Indonesia adalah ....",
+        options: [
+          "bertentangan dengan prinsip persamaan di hadapan hukum karena aturan wajib ditegakkan tanpa pandang bulu",
+          "dapat dimaklumi selama pelanggaran lalu lintas tersebut dilakukan dalam kondisi jalan raya sedang macet",
+          "petugas kepolisian sebaiknya memberikan keringanan sanksi kepada warga yang memiliki hubungan kekerabatan",
+          "aturan larangan melintas di trotoar hanya berlaku bagi pengendara yang berasal dari luar wilayah kabupaten"
+        ],
+        answer: [0],
+        explanation: "Komitmen penegakan hukum mensyaratkan aturan ditegakkan secara tegas, adil, dan tanpa pandang bulu sesuai Pasal 27 ayat (1) UUD NRI Tahun 1945 agar setiap warga percaya pada sistem hukum."
+      },
+
+      // SOAL 25 (C6 - Sangat Sulit - PG)
+      {
+        id: 25,
+        subbab: "E. Komitmen Penerapan Tata Urutan Peraturan Perundang-undangan",
+        type: "pg",
+        cognitive: "C6 (Kreasi)",
+        difficulty: "Sangat Sulit",
+        stimulus: `
+          <div class="bg-blue-50/80 border border-blue-300 rounded-xl p-4">
+            <p class="text-xs sm:text-sm font-bold text-blue-950 mb-2">Cermati peran aktif pelajar dalam mewujudkan komitmen kepatuhan aturan di lingkungan sekolah!</p>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              Dalam rangka menguatkan budaya sadar hukum dan tata tertib di kalangan remaja, Majelis Perwakilan Kelas (MPK) dan OSIS SMP Nusantara berencana mengadakan program <em>"Evaluasi Partisipatif Tata Tertib Siswa"</em> pada akhir semester.
+            </p>
+          </div>
+        `,
+        question: "Rancangan langkah paling tepat yang mencerminkan prinsip pembentukan dan evaluasi peraturan yang baik di tingkat sekolah adalah ....",
+        options: [
+          "menjaring masukan seluruh perwakilan kelas secara terbuka untuk mengevaluasi aturan yang kurang efektif bersama guru",
+          "mengubah seluruh tata tertib sekolah secara sepihak oleh ketua OSIS tanpa berkonsultasi dengan kepala sekolah",
+          "menghapus seluruh aturan kehadiran dan seragam sekolah agar siswa merasa bebas menentukan jadwal belajar",
+          "memberlakukan aturan rahasia yang hanya diketahui pengurus OSIS untuk menjebak siswa yang melakukan pelanggaran"
+        ],
+        answer: [0],
+        explanation: "Menjaring aspirasi seluruh kelas secara terbuka (asas keterbukaan & partisipatif) dan mengevaluasi efektivitas aturan bersama pihak sekolah (asas evaluasi berkala) adalah kreasi komitmen taat aturan yang tepat (C6)."
+      }
+    ];
+
+    // ==================== STATE & PENGACAKAN (FISHER-YATES) ====================
+    let questionsData = [];
+    let currentMode = 'belajar'; // 'belajar' | 'latihan'
+    let currentIndex = 0;
+    let userAnswers = [];
+    let checkedStatus = [];
+    let doubtStatus = [];
+    let isReviewMode = false;
+    let timerSeconds = 60 * 60;
+    let timerInterval = null;
+    let pendingModalAction = null;
+
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function prepareRandomizedQuestions() {
+      // Acak urutan soal dan posisi opsi jawaban A, B, C, D per soal sambil melacak kunci jawaban baru
+      const shuffledQs = shuffleArray(baseQuestionsData);
+      questionsData = shuffledQs.map((q) => {
+        const indexedOptions = q.options.map((text, originalIdx) => ({
+          text,
+          isCorrect: q.answer.includes(originalIdx)
+        }));
+        const shuffledOptions = shuffleArray(indexedOptions);
+        const newOptions = shuffledOptions.map(item => item.text);
+        const newAnswer = shuffledOptions
+          .map((item, newIdx) => (item.isCorrect ? newIdx : -1))
+          .filter(idx => idx !== -1);
+
+        return {
+          ...q,
+          options: newOptions,
+          answer: newAnswer
+        };
+      });
+    }
+
+    // ==================== FUNGSI NAVIGASI LAYAR ====================
+    function startQuiz(mode) {
+      prepareRandomizedQuestions();
+      currentMode = mode;
+      currentIndex = 0;
+      userAnswers = Array.from({ length: questionsData.length }, () => []);
+      checkedStatus = Array(questionsData.length).fill(false);
+      doubtStatus = Array(questionsData.length).fill(false);
+      isReviewMode = false;
+
+      document.getElementById('start-screen').classList.add('hidden');
+      document.getElementById('result-screen').classList.add('hidden');
+      document.getElementById('quiz-screen').classList.remove('hidden');
+
+      const modeBadge = document.getElementById('mode-badge');
+      const timerBox = document.getElementById('timer-box');
+      const finishBtn = document.getElementById('finish-btn');
+      const legendDoubt = document.getElementById('legend-doubt');
+      const legendEval = document.getElementById('legend-eval');
+
+      clearInterval(timerInterval);
+
+      if (mode === 'belajar') {
+        modeBadge.textContent = 'MODE BELAJAR (LANGSUNG PEMBAHASAN)';
+        modeBadge.className = 'px-3 py-1 rounded-lg text-xs font-extrabold uppercase tracking-wider bg-sky-100 text-sky-900 border border-sky-300';
+        timerBox.classList.add('hidden');
+        timerBox.classList.remove('flex');
+        finishBtn.textContent = 'Lihat Rekap Skor';
+        legendDoubt.classList.add('hidden');
+        legendEval.classList.remove('hidden');
+      } else {
+        modeBadge.textContent = 'MODE LATIHAN (SIMULASI UJIAN)';
+        modeBadge.className = 'px-3 py-1 rounded-lg text-xs font-extrabold uppercase tracking-wider bg-blue-900 text-blue-50 border border-blue-950';
+        timerSeconds = 60 * 60;
+        updateTimerDisplay();
+        timerBox.classList.remove('hidden');
+        timerBox.classList.add('flex');
+        finishBtn.textContent = 'Selesai & Kumpulkan';
+        legendDoubt.classList.remove('hidden');
+        legendEval.classList.add('hidden');
+        startTimer();
+      }
+
+      renderQuestion();
+      renderNavGrid();
+      updateProgressText();
+    }
+
+    function startTimer() {
+      clearInterval(timerInterval);
+      timerInterval = setInterval(() => {
+        timerSeconds--;
+        updateTimerDisplay();
+        if (timerSeconds <= 0) {
+          clearInterval(timerInterval);
+          submitQuiz();
+        }
+      }, 1000);
+    }
+
+    function updateTimerDisplay() {
+      const m = Math.floor(timerSeconds / 60);
+      const s = timerSeconds % 60;
+      const display = `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+      const el = document.getElementById('timer-display');
+      el.textContent = display;
+      if (timerSeconds <= 300) {
+        el.parentElement.classList.add('bg-rose-100', 'border-rose-400', 'text-rose-800');
+      } else {
+        el.parentElement.classList.remove('bg-rose-100', 'border-rose-400', 'text-rose-800');
+      }
+    }
+
+    // ==================== RENDER SOAL ====================
+    function renderQuestion() {
+      const q = questionsData[currentIndex];
+      const letters = ['A', 'B', 'C', 'D'];
+
+      // Header badges
+      document.getElementById('q-number-badge').textContent = `Soal ${currentIndex + 1} dari ${questionsData.length}`;
+      document.getElementById('q-type-badge').textContent = q.type === 'pg' ? 'Pilihan Ganda' : 'Pilihan Ganda Kompleks';
+      document.getElementById('q-cog-badge').textContent = q.cognitive;
+      document.getElementById('q-diff-badge').textContent = q.difficulty;
+
+      // Instruksi PG Kompleks
+      const pgkInst = document.getElementById('pgk-instruction');
+      const pgkInstText = document.getElementById('pgk-instruction-text');
+      if (q.type === 'pgk') {
+        pgkInst.classList.remove('hidden');
+        pgkInstText.textContent = q.instructionText || 'PILIHAN GANDA KOMPLEKS — Pilihlah lebih dari satu pernyataan yang benar!';
+      } else {
+        pgkInst.classList.add('hidden');
+      }
+
+      // Stimulus & Pertanyaan
+      document.getElementById('stimulus-container').innerHTML = q.stimulus;
+      document.getElementById('question-text').innerHTML = q.question;
+
+      // Status lock
+      const isLocked = (currentMode === 'belajar' && checkedStatus[currentIndex]) || isReviewMode;
+      const selected = userAnswers[currentIndex];
+
+      // Render Opsi
+      const optionsContainer = document.getElementById('options-container');
+      optionsContainer.innerHTML = '';
+
+      q.options.forEach((optText, idx) => {
+        const isSelected = selected.includes(idx);
+        const isCorrectOpt = q.answer.includes(idx);
+
+        let cardClass = 'option-card w-full text-left p-3.5 sm:p-4 rounded-xl border-2 flex items-start gap-3 cursor-pointer ';
+        let badgeClass = 'w-7 h-7 rounded-lg flex items-center justify-center font-extrabold text-xs shrink-0 mt-0.5 ';
+        let statusTag = '';
+
+        if (isLocked) {
+          cardClass += 'disabled-opt cursor-default ';
+          if (isCorrectOpt && isSelected) {
+            cardClass += 'bg-emerald-50 border-emerald-500 text-emerald-950';
+            badgeClass += 'bg-emerald-600 text-white';
+            statusTag = '<span class="ml-auto text-xs font-bold text-emerald-700 shrink-0">✓ Benar</span>';
+          } else if (isCorrectOpt && !isSelected) {
+            cardClass += 'bg-emerald-50/60 border-emerald-400 border-dashed text-emerald-900';
+            badgeClass += 'bg-emerald-500 text-white';
+            statusTag = '<span class="ml-auto text-xs font-bold text-emerald-700 shrink-0">Kunci Jawaban</span>';
+          } else if (!isCorrectOpt && isSelected) {
+            cardClass += 'bg-rose-50 border-rose-500 text-rose-950';
+            badgeClass += 'bg-rose-600 text-white';
+            statusTag = '<span class="ml-auto text-xs font-bold text-rose-700 shrink-0">✕ Pilihanmu</span>';
+          } else {
+            cardClass += 'bg-slate-50/70 border-slate-200 text-slate-500';
+            badgeClass += 'bg-slate-200 text-slate-600';
+          }
+        } else {
+          if (isSelected) {
+            cardClass += 'bg-blue-50 border-blue-600 text-blue-950 shadow-xs';
+            badgeClass += 'bg-blue-700 text-white';
+          } else {
+            cardClass += 'bg-white border-slate-200 hover:border-blue-400 hover:bg-blue-50/30 text-slate-800';
+            badgeClass += 'bg-blue-100 text-blue-900';
+          }
+        }
+
+        const inputIndicator = q.type === 'pg'
+          ? `<span class="${badgeClass}">${letters[idx]}</span>`
+          : `<span class="${badgeClass}">${isSelected ? '✓' : letters[idx]}</span>`;
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = cardClass;
+        btn.disabled = isLocked;
+        btn.onclick = () => selectOption(idx);
+        btn.innerHTML = `
+          ${inputIndicator}
+          <span class="text-xs sm:text-sm leading-relaxed font-medium">${optText}</span>
+          ${statusTag}
+        `;
+        optionsContainer.appendChild(btn);
+      });
+
+      // Tombol kontrol bawah
+      const checkBtn = document.getElementById('check-answer-btn');
+      const doubtWrap = document.getElementById('doubt-checkbox-wrap');
+      const doubtCb = document.getElementById('doubt-checkbox');
+
+      if (currentMode === 'belajar' && !isReviewMode) {
+        doubtWrap.classList.add('hidden');
+        if (!checkedStatus[currentIndex]) {
+          checkBtn.classList.remove('hidden');
+          checkBtn.disabled = selected.length === 0;
+          checkBtn.className = selected.length === 0
+            ? 'px-4 py-2.5 rounded-xl bg-slate-300 text-slate-500 font-bold text-xs sm:text-sm cursor-not-allowed'
+            : 'px-4 py-2.5 rounded-xl bg-blue-700 hover:bg-blue-800 text-white font-bold text-xs sm:text-sm shadow-sm transition cursor-pointer';
+        } else {
+          checkBtn.classList.add('hidden');
+        }
+      } else if (currentMode === 'latihan' && !isReviewMode) {
+        checkBtn.classList.add('hidden');
+        doubtWrap.classList.remove('hidden');
+        doubtCb.checked = doubtStatus[currentIndex];
+      } else {
+        checkBtn.classList.add('hidden');
+        doubtWrap.classList.add('hidden');
+      }
+
+      // Tombol Prev / Next
+      document.getElementById('prev-btn').disabled = currentIndex === 0;
+      document.getElementById('next-btn').disabled = currentIndex === questionsData.length - 1;
+
+      // Render Kotak Pembahasan
+      renderExplanationBox(isLocked);
+    }
+
+    function selectOption(optIdx) {
+      const q = questionsData[currentIndex];
+      if ((currentMode === 'belajar' && checkedStatus[currentIndex]) || isReviewMode) return;
+
+      if (q.type === 'pg') {
+        userAnswers[currentIndex] = [optIdx];
+      } else {
+        const current = [...userAnswers[currentIndex]];
+        const pos = current.indexOf(optIdx);
+        if (pos > -1) {
+          current.splice(pos, 1);
+        } else {
+          current.push(optIdx);
+        }
+        current.sort((a, b) => a - b);
+        userAnswers[currentIndex] = current;
+      }
+
+      renderQuestion();
+      renderNavGrid();
+      updateProgressText();
+    }
+
+    function checkCurrentAnswer() {
+      if (userAnswers[currentIndex].length === 0) return;
+      checkedStatus[currentIndex] = true;
+      renderQuestion();
+      renderNavGrid();
+    }
+
+    function toggleDoubt() {
+      doubtStatus[currentIndex] = document.getElementById('doubt-checkbox').checked;
+      renderNavGrid();
+    }
+
+    function isAnswerCorrect(index) {
+      const q = questionsData[index];
+      const u = userAnswers[index];
+      if (u.length !== q.answer.length) return false;
+      const sortedU = [...u].sort((a, b) => a - b);
+      const sortedA = [...q.answer].sort((a, b) => a - b);
+      return sortedU.every((val, i) => val === sortedA[i]);
+    }
+
+    function renderExplanationBox(show) {
+      const box = document.getElementById('explanation-box');
+      if (!show) {
+        box.classList.add('hidden');
+        return;
+      }
+
+      const q = questionsData[currentIndex];
+      const correct = isAnswerCorrect(currentIndex);
+      const letters = ['A', 'B', 'C', 'D'];
+      const keyLabels = q.answer.map(i => letters[i]).join(', ');
+      const userLabels = userAnswers[currentIndex].length > 0
+        ? userAnswers[currentIndex].map(i => letters[i]).join(', ')
+        : 'Tidak dijawab';
+
+      box.classList.remove('hidden');
+      if (correct) {
+        box.className = 'mt-5 rounded-2xl p-4 sm:p-5 border-2 bg-emerald-50/80 border-emerald-400 text-emerald-950';
+        document.getElementById('exp-status-icon').textContent = '🎉';
+        document.getElementById('exp-status-title').textContent = 'Jawabanmu BENAR!';
+        document.getElementById('exp-key-text').className = 'text-xs sm:text-sm font-bold text-emerald-800 mb-2';
+      } else {
+        box.className = 'mt-5 rounded-2xl p-4 sm:p-5 border-2 bg-rose-50/80 border-rose-400 text-rose-950';
+        document.getElementById('exp-status-icon').textContent = '💡';
+        document.getElementById('exp-status-title').textContent = 'Jawabanmu KURANG TEPAT';
+        document.getElementById('exp-key-text').className = 'text-xs sm:text-sm font-bold text-rose-800 mb-2';
+      }
+
+      document.getElementById('exp-key-text').textContent = `Kunci Jawaban: ${keyLabels} | Jawabanmu: ${userLabels}`;
+      document.getElementById('exp-detail-text').innerHTML = `<strong>Pembahasan:</strong> ${q.explanation}`;
+    }
+
+    // ==================== NAVIGASI NOMOR ====================
+    function renderNavGrid() {
+      const grid = document.getElementById('nav-grid');
+      grid.innerHTML = '';
+
+      questionsData.forEach((q, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = idx + 1;
+        btn.onclick = () => {
+          currentIndex = idx;
+          renderQuestion();
+          renderNavGrid();
+        };
+
+        const isCurrent = idx === currentIndex;
+        const isAnswered = userAnswers[idx].length > 0;
+        const isEvaluated = (currentMode === 'belajar' && checkedStatus[idx]) || isReviewMode;
+
+        let cls = 'h-9 rounded-xl font-bold text-xs transition flex items-center justify-center cursor-pointer ';
+
+        if (isCurrent) {
+          cls += 'ring-2 ring-offset-1 ring-blue-700 ';
+        }
+
+        if (isEvaluated) {
+          if (isAnswerCorrect(idx)) {
+            cls += 'bg-emerald-500 text-white';
+          } else {
+            cls += 'bg-rose-500 text-white';
+          }
+        } else if (currentMode === 'latihan' && doubtStatus[idx]) {
+          cls += 'bg-amber-300 border border-amber-600 text-amber-950';
+        } else if (isAnswered) {
+          cls += 'bg-blue-100 border border-blue-400 text-blue-950';
+        } else if (isCurrent) {
+          cls += 'bg-blue-700 text-white';
+        } else {
+          cls += 'bg-slate-100 border border-slate-300 text-slate-700 hover:bg-blue-50';
+        }
+
+        btn.className = cls;
+        grid.appendChild(btn);
+      });
+    }
+
+    function updateProgressText() {
+      const answeredCount = userAnswers.filter(a => a.length > 0).length;
+      document.getElementById('progress-text').textContent = `Terjawab: ${answeredCount} / ${questionsData.length}`;
+    }
+
+    function prevQuestion() {
+      if (currentIndex > 0) {
+        currentIndex--;
+        renderQuestion();
+        renderNavGrid();
+      }
+    }
+
+    function nextQuestion() {
+      if (currentIndex < questionsData.length - 1) {
+        currentIndex++;
+        renderQuestion();
+        renderNavGrid();
+      }
+    }
+
+    // ==================== MODAL & PENYELESAIAN ====================
+    function openSwitchModal() {
+      document.getElementById('modal-title').textContent = 'Ganti Mode atau Reset Kuis?';
+      document.getElementById('modal-message').textContent = 'Progres jawaban saat ini akan diatur ulang dan urutan soal serta opsi jawaban akan diacak kembali saat sesi dimulai. Lanjutkan?';
+      pendingModalAction = () => {
+        clearInterval(timerInterval);
+        resetToHome();
+      };
+      document.getElementById('custom-modal').classList.remove('hidden');
+    }
+
+    function openFinishModal() {
+      const unanswered = userAnswers.filter(a => a.length === 0).length;
+      document.getElementById('modal-title').textContent = 'Selesaikan & Lihat Hasil?';
+      document.getElementById('modal-message').textContent = unanswered > 0
+        ? `Masih terdapat ${unanswered} soal yang belum kamu jawab. Apakah kamu yakin ingin menyelesaikan sesi sekarang?`
+        : 'Semua soal telah kamu jawab. Klik "Ya, Lanjutkan" untuk melihat skor akhir dan analisis pembahasan.';
+      pendingModalAction = () => {
+        submitQuiz();
+      };
+      document.getElementById('custom-modal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('custom-modal').classList.add('hidden');
+      pendingModalAction = null;
+    }
+
+    document.getElementById('modal-confirm-btn').onclick = function () {
+      if (pendingModalAction) {
+        const fn = pendingModalAction;
+        closeModal();
+        fn();
+      }
+    };
+
+    function submitQuiz() {
+      clearInterval(timerInterval);
+      isReviewMode = true;
+
+      let totalCorrect = 0;
+      let pgCorrect = 0;
+      let pgkCorrect = 0;
+
+      const subbabStats = {};
+
+      questionsData.forEach((q, idx) => {
+        if (!subbabStats[q.subbab]) {
+          subbabStats[q.subbab] = { total: 0, correct: 0 };
+        }
+        subbabStats[q.subbab].total++;
+
+        if (isAnswerCorrect(idx)) {
+          totalCorrect++;
+          subbabStats[q.subbab].correct++;
+          if (q.type === 'pg') pgCorrect++;
+          else pgkCorrect++;
+        }
+      });
+
+      const score = Math.round((totalCorrect / questionsData.length) * 100);
+      let predicate = 'Perlu Bimbingan';
+      if (score >= 90) predicate = 'Sangat Baik (Mahir)';
+      else if (score >= 75) predicate = 'Baik (Cakap)';
+      else if (score >= 60) predicate = 'Cukup (Layak)';
+
+      document.getElementById('final-score').textContent = score;
+      document.getElementById('final-predicate').textContent = predicate;
+      document.getElementById('stat-correct').textContent = totalCorrect;
+      document.getElementById('stat-wrong').textContent = questionsData.length - totalCorrect;
+      document.getElementById('stat-pg').textContent = `${pgCorrect}/18`;
+      document.getElementById('stat-pgk').textContent = `${pgkCorrect}/7`;
+
+      // Render analisis per subbab
+      const topicContainer = document.getElementById('topic-analysis');
+      topicContainer.innerHTML = '';
+
+      Object.keys(subbabStats).sort().forEach((subbab) => {
+        const data = subbabStats[subbab];
+        const pct = Math.round((data.correct / data.total) * 100);
+        const row = document.createElement('div');
+        row.innerHTML = `
+          <div class="flex justify-between font-semibold text-slate-800 mb-1">
+            <span>${subbab}</span>
+            <span>${data.correct}/${data.total} Soal (${pct}%)</span>
+          </div>
+          <div class="w-full h-2.5 bg-blue-200/70 rounded-full overflow-hidden">
+            <div class="h-full bg-blue-700 rounded-full" style="width: ${pct}%"></div>
+          </div>
+        `;
+        topicContainer.appendChild(row);
+      });
+
+      document.getElementById('quiz-screen').classList.add('hidden');
+      document.getElementById('result-screen').classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function enterReviewMode() {
+      isReviewMode = true;
+      currentIndex = 0;
+
+      document.getElementById('result-screen').classList.add('hidden');
+      document.getElementById('quiz-screen').classList.remove('hidden');
+
+      const modeBadge = document.getElementById('mode-badge');
+      modeBadge.textContent = 'MODE TINJAUAN PEMBAHASAN LENGKAP';
+      modeBadge.className = 'px-3 py-1 rounded-lg text-xs font-extrabold uppercase tracking-wider bg-emerald-100 text-emerald-900 border border-emerald-300';
+
+      document.getElementById('timer-box').classList.add('hidden');
+      document.getElementById('timer-box').classList.remove('flex');
+      document.getElementById('legend-doubt').classList.add('hidden');
+      document.getElementById('legend-eval').classList.remove('hidden');
+
+      renderQuestion();
+      renderNavGrid();
+    }
+
+    function resetToHome() {
+      clearInterval(timerInterval);
+      isReviewMode = false;
+      document.getElementById('quiz-screen').classList.add('hidden');
+      document.getElementById('result-screen').classList.add('hidden');
+      document.getElementById('start-screen').classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>
